@@ -1,12 +1,12 @@
 # VerityLab Live AI Model Pricing & Context Ground-Truth
 
-> Generated: 2026-12-22T15:28:06Z
-> Models tracked: 302
-> Provenance SHA-256: 568fe50fe1893e4ee74dbb2a4e17d7611cc68d98fe36f3cc231bb33dd5415250
+> Generated: 2026-12-22T21:05:41Z
+> Models tracked: 304
+> Provenance SHA-256: ee674b33202c8ed47b595dd881154748313f0df96031074e02a2ab0c144735a1
 
 Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - amazon/ergo-1.0 | amazon | 1048576 | 1.0 | 3.0
-- amazon/ergo-1.0:batch | amazon | 1048576 | 0.475 | 1.437
+- amazon/ergo-1.0:batch | amazon | 1048576 | 0.485 | 1.466
 - amazon/ergo-1.0:tee | amazon | 1048576 | 0.85 | 2.65
 - amazon/nova-2-lite-v1 | amazon | 1000000 | 0.33 | 2.75
 - amazon/nova-lite-v1 | amazon | 300000 | 0.06 | 0.24
@@ -39,6 +39,7 @@ Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - anthropic/claude-opus-5.5 | anthropic | 1000000 | 4.0 | 20.0
 - anthropic/claude-opus-5.5:batch | anthropic | 1000000 | 2.0 | 10.0
 - anthropic/claude-opus-5.6 | anthropic | 1000000 | 4.0 | 20.0
+- anthropic/claude-opus-5.6:batch | anthropic | 1000000 | 2.0 | 10.0
 - anthropic/claude-opus-5:batch | anthropic | 1000000 | 2.5 | 12.5
 - anthropic/claude-sonnet-4.5 | anthropic | 1000000 | 3.0 | 15.0
 - anthropic/claude-sonnet-4.6 | anthropic | 1000000 | 3.0 | 15.0
@@ -47,6 +48,7 @@ Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - anthropic/claude-sonnet-5.5 | anthropic | 1000000 | 2.0 | 10.0
 - anthropic/claude-sonnet-5.5:batch | anthropic | 1000000 | 1.0 | 5.0
 - anthropic/claude-sonnet-5.6 | anthropic | 1000000 | 2.0 | 10.0
+- anthropic/claude-sonnet-5.6:batch | anthropic | 1000000 | 1.0 | 5.0
 - anthropic/claude-sonnet-5:batch | anthropic | 1000000 | 1.0 | 5.0
 - cohere/command-a | cohere | 256000 | 2.5 | 10.0
 - cohere/command-a-plus | cohere | 192000 | 0.3 | 1.5
@@ -63,5 +65,3 @@ Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - deepseek/deepseek-v4-flash | deepseek | 1048576 | 0.09 | 0.18
 - deepseek/deepseek-v4-flash-0731 | deepseek | 1048576 | 0.06 | 0.18
 - deepseek/deepseek-v4-flash-0731:batch | deepseek | 1048576 | 0.048 | 0.144
-- deepseek/deepseek-v4-flash-vision-exp | deepseek | 1048576 | 0.2156 | 0.6468
-- deepseek/deepseek-v4-pro | deepseek | 1048576 | 0.87725 | 1.5082

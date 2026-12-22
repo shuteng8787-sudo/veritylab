@@ -18,3 +18,8 @@
 - Added: 0 | Removed: 0 | Changed: 2
 - Sample changed: `deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214:batch`
 
+## 2026-12-22T21:05:41Z
+- Added: 2 | Removed: 0 | Changed: 4
+- Sample added: `anthropic/claude-opus-5.6:batch, anthropic/claude-sonnet-5.6:batch`
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
+

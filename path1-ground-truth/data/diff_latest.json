@@ -1,18 +1,38 @@
 {
-  "generated_at": "2026-12-22T15:28:06Z",
-  "previous_at": "2026-12-22T15:08:21Z",
-  "added_count": 0,
+  "generated_at": "2026-12-22T21:05:41Z",
+  "previous_at": "2026-12-22T15:28:06Z",
+  "added_count": 2,
   "removed_count": 0,
-  "changed_count": 2,
-  "added": [],
+  "changed_count": 4,
+  "added": [
+    "anthropic/claude-opus-5.6:batch",
+    "anthropic/claude-sonnet-5.6:batch"
+  ],
   "removed": [],
   "changed": [
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.475,
+          "new": 0.485
+        },
+        "output_usd_per_1m": {
+          "old": 1.437,
+          "new": 1.466
+        }
+      }
+    },
     {
       "id": "deepseek/deepseek-v4-pro",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.888188,
-          "new": 0.87725
+          "old": 0.87725,
+          "new": 0.7336
+        },
+        "output_usd_per_1m": {
+          "old": 1.5082,
+          "new": 1.524
         }
       }
     },
@@ -20,8 +40,21 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "changes": {
         "output_usd_per_1m": {
-          "old": 0.194,
-          "new": 0.15
+          "old": 0.15,
+          "new": 0.174
+        }
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.075,
+          "new": 0.06375
+        },
+        "output_usd_per_1m": {
+          "old": 0.225,
+          "new": 0.19125
         }
       }
     }

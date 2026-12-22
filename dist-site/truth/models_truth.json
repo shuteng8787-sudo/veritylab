@@ -1,13 +1,13 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-22T15:28:06Z",
+  "generated_at": "2026-12-22T21:05:41Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "568fe50fe1893e4ee74dbb2a4e17d7611cc68d98fe36f3cc231bb33dd5415250",
-  "model_count": 302,
+  "source_sha256": "ee674b33202c8ed47b595dd881154748313f0df96031074e02a2ab0c144735a1",
+  "model_count": 304,
   "models": [
     {
       "id": "amazon/ergo-1.0",
@@ -21,8 +21,8 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.475,
-      "output_usd_per_1m": 1.437,
+      "input_usd_per_1m": 0.485,
+      "output_usd_per_1m": 1.466,
       "updated_at": "2026-12-01"
     },
     {
@@ -282,6 +282,14 @@
       "updated_at": "2026-12-21"
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "provider": "anthropic",
+      "context_length": 1000000,
+      "input_usd_per_1m": 2.0,
+      "output_usd_per_1m": 10.0,
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": "anthropic/claude-opus-5:batch",
       "provider": "anthropic",
       "context_length": 1000000,
@@ -343,6 +351,14 @@
       "context_length": 1000000,
       "input_usd_per_1m": 2.0,
       "output_usd_per_1m": 10.0,
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "provider": "anthropic",
+      "context_length": 1000000,
+      "input_usd_per_1m": 1.0,
+      "output_usd_per_1m": 5.0,
       "updated_at": "2026-12-21"
     },
     {
@@ -485,8 +501,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.87725,
-      "output_usd_per_1m": 1.5082,
+      "input_usd_per_1m": 0.7336,
+      "output_usd_per_1m": 1.524,
       "updated_at": "2026-04-24"
     },
     {
@@ -542,7 +558,7 @@
       "provider": "deepseek",
       "context_length": 1048576,
       "input_usd_per_1m": 0.045,
-      "output_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.174,
       "updated_at": "2026-12-14"
     },
     {
@@ -933,8 +949,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "provider": "google",
       "context_length": 262144,
-      "input_usd_per_1m": 0.075,
-      "output_usd_per_1m": 0.225,
+      "input_usd_per_1m": 0.06375,
+      "output_usd_per_1m": 0.19125,
       "updated_at": "2026-04-03"
     },
     {
