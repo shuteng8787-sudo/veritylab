@@ -14,3 +14,7 @@
 - Added: 0 | Removed: 0 | Changed: 1
 - Sample changed: `amazon/ergo-1.0:batch`
 
+## 2026-12-22T15:28:06Z
+- Added: 0 | Removed: 0 | Changed: 2
+- Sample changed: `deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214:batch`
+

@@ -18,6 +18,7 @@
       "path2_test": 120,
       "path3_test": 120,
       "path3_selfcheck": 60,
+      "edge_worker_test": 60,
       "build_site": 120,
       "publish_if_enabled": 180
     }

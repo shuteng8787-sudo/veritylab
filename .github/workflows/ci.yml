@@ -30,3 +30,6 @@ jobs:
 
       - name: Test Path 3 (Deterministic Tools)
         run: node --test path3-deterministic-tools/tests/verifier.test.js
+
+      - name: Test Unified Edge Worker
+        run: node --test path1-ground-truth/edge-worker/test/worker.test.js

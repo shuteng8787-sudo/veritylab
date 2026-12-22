@@ -1,9 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "veritylab-ground-truth-api",
+  "name": "veritylab-api",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "vars": {
+    "TRUTH_SNAPSHOT_URL": "https://shuteng8787-sudo.github.io/veritylab/truth/data/models_truth.json",
+    "TRUST_SNAPSHOT_URL": "https://shuteng8787-sudo.github.io/veritylab/trust/leaderboard.json",
     "X402_ENABLED": "false",
     "X402_NETWORK": "base",
     "X402_PRICE_USD": "0.005",

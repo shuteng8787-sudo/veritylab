@@ -102,7 +102,7 @@ def _render_root_index(truth: dict[str, Any], board: dict[str, Any], built_at: s
   </section>
 
   <section class="card">
-    <h2>3. @veritylab/agent-verify</h2>
+    <h2>3. verity-agent-verify</h2>
     <div class="stat">0 Dependencies</div>
     <p>Deterministic CLI, stdio MCP Server, and <code>SKILL.md</code> verifier outputting compact JSON with machine-actionable <code>fix_hint</code> guidance.</p>
     <p class="meta">Targets: MCP Manifest · SKILL.md · OpenAPI 3.x</p>
@@ -125,7 +125,7 @@ def _render_verify_index(built_at: str) -> str:
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>@veritylab/agent-verify — Deterministic Verifier &amp; MCP Server</title>
+<title>verity-agent-verify — Deterministic Verifier &amp; MCP Server</title>
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.6; }}
   pre {{ background: #111827; color: #f9fafb; padding: 1rem; border-radius: 8px; overflow-x: auto; font-size: .88rem; }}
@@ -134,7 +134,7 @@ def _render_verify_index(built_at: str) -> str:
 </head>
 <body>
 <p><a href="../">&larr; Back to VerityLab</a></p>
-<h1>@veritylab/agent-verify</h1>
+<h1>verity-agent-verify</h1>
 <p>Zero-dependency deterministic verifier for MCP tool manifests, <code>SKILL.md</code> packages, and OpenAPI 3.x JSON specifications. Designed specifically for AI agents with compact token output and self-healing <code>fix_hint</code> suggestions.</p>
 <h2>Quick Usage</h2>
 <pre><code># CLI

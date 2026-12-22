@@ -228,34 +228,60 @@ def render_badge_svg(record: dict[str, Any]) -> str:
 """
 
 
-def fetch_official_mcp_registry(limit: int = 30) -> list[tuple[str, str, Any, str]]:
-    url = f"https://registry.modelcontextprotocol.io/v0/servers?limit={limit}"
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=15) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            items = data.get("servers", [])
-            results: list[tuple[str, str, Any, str]] = []
-            for entry in items:
-                srv = entry.get("server") if isinstance(entry, dict) and "server" in entry else entry
-                if not isinstance(srv, dict):
-                    continue
-                name = str(srv.get("name", "")).strip()
-                if not name:
-                    continue
-                version = str(srv.get("version", "")).strip()
-                target_id = f"{name}@{version}" if version else name
-                repo_url = ""
-                repo = srv.get("repository")
-                if isinstance(repo, dict):
-                    repo_url = str(repo.get("url", ""))
-                results.append((target_id, "mcp-registry", srv, repo_url or url))
-            return results
-        except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
-    return []
+def fetch_official_mcp_registry(limit: int = 150) -> list[tuple[str, str, Any, str]]:
+    """Paginate Official MCP Registry using metadata.nextCursor (guarded against cursor loops)."""
+    import urllib.parse
+
+    results: list[tuple[str, str, Any, str]] = []
+    cursor: str | None = None
+    seen_cursors: set[str] = set()
+    page_size = min(50, max(1, limit))
+
+    while len(results) < limit:
+        params: dict[str, Any] = {"limit": min(page_size, limit - len(results))}
+        if cursor:
+            params["cursor"] = cursor
+        url = f"https://registry.modelcontextprotocol.io/v0/servers?{urllib.parse.urlencode(params)}"
+        data: dict[str, Any] | None = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
+                with urllib.request.urlopen(req, timeout=15) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                break
+            except (urllib.error.URLError, TimeoutError, OSError, json.JSONDecodeError):
+                if attempt < 2:
+                    time.sleep(1.5 * (attempt + 1))
+        if not data:
+            break
+
+        items = data.get("servers", [])
+        if not items:
+            break
+        for entry in items:
+            srv = entry.get("server") if isinstance(entry, dict) and "server" in entry else entry
+            if not isinstance(srv, dict):
+                continue
+            name = str(srv.get("name", "")).strip()
+            if not name:
+                continue
+            version = str(srv.get("version", "")).strip()
+            target_id = f"{name}@{version}" if version else name
+            repo_url = ""
+            repo = srv.get("repository")
+            if isinstance(repo, dict):
+                repo_url = str(repo.get("url", ""))
+            results.append((target_id, "mcp-registry", srv, repo_url or url))
+            if len(results) >= limit:
+                break
+
+        next_cursor = (data.get("metadata") or {}).get("nextCursor")
+        if not next_cursor or next_cursor in seen_cursors:
+            break
+        seen_cursors.add(next_cursor)
+        cursor = str(next_cursor)
+
+    return results
 
 
 def collect_local_self_audits() -> list[tuple[str, str, Any, str]]:
@@ -323,7 +349,7 @@ def render_leaderboard_html(board: dict[str, Any]) -> str:
 """
 
 
-def run_scanner(limit: int = 30) -> dict[str, Any]:
+def run_scanner(limit: int = 150) -> dict[str, Any]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     BADGES_DIR.mkdir(parents=True, exist_ok=True)
     SITE_DIR.mkdir(parents=True, exist_ok=True)

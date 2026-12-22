@@ -1,22 +1,27 @@
 {
-  "generated_at": "2026-12-22T15:08:21Z",
-  "previous_at": "2026-12-22T14:54:27Z",
+  "generated_at": "2026-12-22T15:28:06Z",
+  "previous_at": "2026-12-22T15:08:21Z",
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 1,
+  "changed_count": 2,
   "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "amazon/ergo-1.0:batch",
+      "id": "deepseek/deepseek-v4-pro",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.439,
-          "new": 0.475
-        },
+          "old": 0.888188,
+          "new": 0.87725
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "changes": {
         "output_usd_per_1m": {
-          "old": 1.327,
-          "new": 1.437
+          "old": 0.194,
+          "new": 0.15
         }
       }
     }

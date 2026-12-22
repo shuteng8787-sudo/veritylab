@@ -1,11 +1,20 @@
 {
-  "name": "@veritylab/agent-verify",
+  "name": "verity-agent-verify",
   "version": "0.1.0",
   "type": "module",
   "license": "MIT",
   "description": "Zero-dependency, ultra-low-token deterministic verifier for MCP manifests, SKILL.md packages, and OpenAPI specs with self-healing fix hints.",
   "keywords": ["mcp", "agent", "skill", "verifier", "ax", "security"],
   "files": ["bin", "src", "skills", "README.md", "server.json"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shuteng8787-sudo/veritylab.git",
+    "directory": "path3-deterministic-tools"
+  },
+  "homepage": "https://shuteng8787-sudo.github.io/veritylab/verify/",
+  "bugs": {
+    "url": "https://github.com/shuteng8787-sudo/veritylab/issues"
+  },
   "bin": {
     "verity-verify": "./bin/cli.js",
     "verity-verify-mcp": "./src/mcp-server.js"

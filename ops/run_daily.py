@@ -143,6 +143,7 @@ def main() -> int:
         ("path2_test", [python_bin, "-m", "unittest", "discover", "-s", str(ROOT_DIR / "path2-trust-oracle" / "tests"), "-v"], ROOT_DIR),
         ("path3_test", ["node", "--test", str(ROOT_DIR / "path3-deterministic-tools" / "tests" / "verifier.test.js")], ROOT_DIR / "path3-deterministic-tools"),
         ("path3_selfcheck", ["node", str(ROOT_DIR / "path3-deterministic-tools" / "bin" / "cli.js"), "--type", "skill-md", str(ROOT_DIR / "path3-deterministic-tools" / "skills" / "verity-verify" / "SKILL.md")], ROOT_DIR / "path3-deterministic-tools"),
+        ("edge_worker_test", ["node", "--test", str(ROOT_DIR / "path1-ground-truth" / "edge-worker" / "test" / "worker.test.js")], ROOT_DIR / "path1-ground-truth" / "edge-worker"),
         ("build_site", [python_bin, str(ROOT_DIR / "ops" / "build_site.py")], ROOT_DIR),
         ("publish_if_enabled", [python_bin, str(ROOT_DIR / "ops" / "publish.py")], ROOT_DIR),
     ]

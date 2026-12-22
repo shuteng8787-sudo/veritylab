@@ -13,7 +13,7 @@ Neutral, open-source, provenance-hashed infrastructure for AI agents: live groun
 | :--- | :--- | :--- | :--- |
 | **1. Live Ground-Truth Registry** | `path1-ground-truth/` | [Browse Registry](https://shuteng8787-sudo.github.io/veritylab/truth/) | Machine-native pricing (`$/1M` tokens), context limits, SHA-256 provenance snapshots, anomaly guards, and diff logs across major AI providers. Includes Edge Worker (`x402`-ready) & lightweight Apify Actor templates. |
 | **2. Trust & AX Oracle** | `path2-trust-oracle/` | [View Leaderboard](https://shuteng8787-sudo.github.io/veritylab/trust/) | Low-false-positive scanning for hidden Unicode smuggling, covert prompt-injection / tool-poisoning phrases, version-pinned `name@version` Rug-Pull drift detection, AX token-cost scoring, and embeddable SVG badges. |
-| **3. `@veritylab/agent-verify`** | `path3-deterministic-tools/` | [Read Docs](https://shuteng8787-sudo.github.io/veritylab/verify/) | Zero-dependency Node.js CLI, stdio MCP server, and `SKILL.md` package that validates MCP manifests, `SKILL.md` docs, and OpenAPI 3.x JSON with machine-actionable `fix_hint` guidance. |
+| **3. `verity-agent-verify`** | `path3-deterministic-tools/` | [Read Docs](https://shuteng8787-sudo.github.io/veritylab/verify/) | Zero-dependency Node.js CLI, stdio MCP server, and `SKILL.md` package that validates MCP manifests, `SKILL.md` docs, and OpenAPI 3.x JSON with machine-actionable `fix_hint` guidance. |
 
 ## Quick Start
 
