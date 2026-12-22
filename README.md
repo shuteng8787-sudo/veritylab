@@ -5,7 +5,15 @@
 
 Neutral, open-source, provenance-hashed infrastructure for AI agents: live ground-truth pricing data, low-false-positive MCP / `SKILL.md` security & AX auditing, and zero-dependency deterministic verifiers.
 
-**Live Site:** https://shuteng8787-sudo.github.io/veritylab/
+**Live Site:** https://shuteng8787-sudo.github.io/veritylab/  
+**Live Edge API (Free Tier, `x402`-ready):** https://veritylab-api.veritylab.workers.dev/v1/health
+
+### Edge API Endpoints
+
+- `GET /v1/health` — service status & route index
+- `GET /v1/models?provider=openai&q=gpt` — live ground-truth pricing & context limits
+- `GET /v1/trust?grade=A%2B&q=mcp` — security & AX oracle leaderboard
+- `GET /v1/trust/<slug>` — single-tool KYA / AX lookup for Router Agents
 
 ## Three Open-Source Pillars
 

@@ -112,7 +112,7 @@ def _render_root_index(truth: dict[str, Any], board: dict[str, Any], built_at: s
 </div>
 
 <footer>
-  Built at <code>{html.escape(built_at)}</code> · Zero telemetry · MIT License
+  Edge API: <a href="https://veritylab-api.veritylab.workers.dev/v1/health"><code>veritylab-api.veritylab.workers.dev</code></a> · Built at <code>{html.escape(built_at)}</code> · Zero telemetry · MIT License
 </footer>
 </body>
 </html>
