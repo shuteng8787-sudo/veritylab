@@ -1,61 +1,43 @@
-# VerityLab（Verity Agent Lab）
+# VerityLab
 
-面向 AI Agent 生态（B2A: Business-to-Agent）的**中立开源基础设施实验室**。  
-严格遵循 **0 本金起步、全自动每日推进、先赢机器与生态信任、后期自然变现** 原则。
+[![VerityLab CI](https://github.com/shuteng8787-sudo/veritylab/actions/workflows/ci.yml/badge.svg)](https://github.com/shuteng8787-sudo/veritylab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-## 三条正交产品线
+Neutral, open-source, provenance-hashed infrastructure for AI agents: live ground-truth pricing data, low-false-positive MCP / `SKILL.md` security & AX auditing, and zero-dependency deterministic verifiers.
 
-| 路径 | 目录 | 定位 | 变现与分发 |
+**Live Site:** https://shuteng8787-sudo.github.io/veritylab/
+
+## Three Open-Source Pillars
+
+| Pillar | Directory | Live View | What It Provides |
 | :--- | :--- | :--- | :--- |
-| **路径一：Live Ground-Truth** | `path1-ground-truth/` | 全球 AI 模型 / API / 云基建实时定价、上下文限额与变更事实库（官方一手源 + SHA-256 溯源） | GitHub 开源仓 + Cloudflare Pages + Apify PPE Actor + Edge API（预埋 x402） |
-| **路径二：Trust & AX Oracle** | `path2-trust-oracle/` | MCP Server 与 `SKILL.md` 低误报安全审计、防 Rug Pull 指纹监控与 Token 效能评级 Oracle | 公开榜单 + 动态 SVG 信任徽章（病毒式外链）+ x402 安检 API + ERC-8004 兼容凭据 |
-| **路径三：Deterministic Tools** | `path3-deterministic-tools/` | 零依赖、极低 Token 占用、自带自愈修复指令（`fix_hint`）的确定性核验工具与认证 Skills | `@veritylab/agent-verify`（CLI + Local MCP + `SKILL.md`）+ Agensi / MCPize |
+| **1. Live Ground-Truth Registry** | `path1-ground-truth/` | [Browse Registry](https://shuteng8787-sudo.github.io/veritylab/truth/) | Machine-native pricing (`$/1M` tokens), context limits, SHA-256 provenance snapshots, anomaly guards, and diff logs across major AI providers. Includes Edge Worker (`x402`-ready) & lightweight Apify Actor templates. |
+| **2. Trust & AX Oracle** | `path2-trust-oracle/` | [View Leaderboard](https://shuteng8787-sudo.github.io/veritylab/trust/) | Low-false-positive scanning for hidden Unicode smuggling, covert prompt-injection / tool-poisoning phrases, version-pinned `name@version` Rug-Pull drift detection, AX token-cost scoring, and embeddable SVG badges. |
+| **3. `@veritylab/agent-verify`** | `path3-deterministic-tools/` | [Read Docs](https://shuteng8787-sudo.github.io/veritylab/verify/) | Zero-dependency Node.js CLI, stdio MCP server, and `SKILL.md` package that validates MCP manifests, `SKILL.md` docs, and OpenAPI 3.x JSON with machine-actionable `fix_hint` guidance. |
 
-## 每日自动运行时间窗
+## Quick Start
 
-- **启动时间**：每天 **05:05（Asia/Shanghai）**（避开 `03:00–05:00` 其他定时任务）
-- **硬性停机线**：最晚 **06:55（Asia/Shanghai）** 前主动收尾停机，严格不超过 07:00
-- **总时长上限**：`max_total_runtime_seconds = 6300`（105 分钟）
-- **周度复盘**：每周日在 06:55 前额外执行 `ops/run_weekly_audit.py`，对照 30/60/90/180 天淘汰线输出 3 分钟极简周报
+```bash
+# Run all deterministic unit tests (zero external dependencies)
+python -m unittest discover -s path1-ground-truth/tests -v
+python -m unittest discover -s path2-trust-oracle/tests -v
+node --test path3-deterministic-tools/tests/verifier.test.js
 
-## 目录结构
+# Verify an MCP manifest or SKILL.md locally
+node path3-deterministic-tools/bin/cli.js --type mcp-manifest manifest.json
+node path3-deterministic-tools/bin/cli.js --type skill-md path3-deterministic-tools/skills/verity-verify/SKILL.md
 
-```text
-D:\赚钱项目\
-├── README.md                       # 项目总览与常用命令
-├── 账号与上线配置清单.md            # 一次性人工账号/Token 配置清单（约 45-60 分钟）
-├── .env.example                    # 环境变量模板（填入真实 Token 并复制为 .env 后启用自动发布）
-├── docs/
-│   └── B2A调研与三路径蓝图.md       # 完整实证调研报告、三路径方案及 1M/6M/12M 盈亏预测
-├── ops/
-│   ├── config.json                 # 调度窗口、超时、重试上限与淘汰线阈值
-│   ├── run_daily.py                # 每日三线自动流水线总控（支持 --enforce-window 06:55 硬停）
-│   └── run_weekly_audit.py         # 周日淘汰线审计报告生成器
-├── path1-ground-truth/             # 路径一：实时事实库 + Edge Worker + Apify Actor 模板
-├── path2-trust-oracle/             # 路径二：安全/防 Rug Pull/AX 扫描器 + SVG 徽章生成器
-├── path3-deterministic-tools/      # 路径三：零依赖 Node.js 24 CLI + stdio MCP + SKILL.md
-└── reports/
-    ├── metrics.jsonl               # 每日结构化指标流水
-    ├── daily/                      # 每日运行日报 YYYY-MM-DD.md
-    └── weekly/                     # 每周复盘周报 YYYY-Www.md
+# Rebuild unified static site into dist-site/
+python ops/build_site.py
 ```
 
-## 常用本地命令
+## Design Principles
 
-```powershell
-# 运行每日三线全流程（带 06:55 硬停保护）
-python D:\赚钱项目\ops\run_daily.py --enforce-window
+- **Zero telemetry, zero lock-in, MIT licensed.**
+- **Provenance first:** SHA-256 hashing and deterministic anomaly guards before publishing snapshots.
+- **Evidence over noise:** Security findings include exact rule IDs and context snippets; schema drift checks pin to `name@version` to avoid false-positive churn.
+- **Agent Experience (AX) native:** Compact JSON output and actionable `fix_hint` fields minimize retry loops and token burn.
 
-# 运行每日三线全流程（手动随时测试，不触发 06:55 时钟截断）
-python D:\赚钱项目\ops\run_daily.py
+## License
 
-# 生成周度战略审计报告
-python D:\赚钱项目\ops\run_weekly_audit.py
-
-# 分别运行三线单元测试
-python -m unittest discover -s D:\赚钱项目\path1-ground-truth\tests -v
-python -m unittest discover -s D:\赚钱项目\path2-trust-oracle\tests -v
-node --test D:\赚钱项目\path3-deterministic-tools\tests\verifier.test.js
-```
-
-> **提示**：在尚未配置 Git/GitHub/Cloudflare/Apify Token 前，本地流水线依然可以 100% 独立完成真实数据抓取、安全扫描、SVG 徽章生成、确定性测试与日报归档。完成账号配置后见 [账号与上线配置清单.md](账号与上线配置清单.md)。
+[MIT](LICENSE)

@@ -1,5 +1,6 @@
 .env
 .env.local
+private/
 reports/
 __pycache__/
 *.pyc

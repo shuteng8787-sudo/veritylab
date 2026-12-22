@@ -10,3 +10,7 @@
 ## 2026-12-22T14:54:27Z
 - Added: 0 | Removed: 0 | Changed: 0
 
+## 2026-12-22T15:08:21Z
+- Added: 0 | Removed: 0 | Changed: 1
+- Sample changed: `amazon/ergo-1.0:batch`
+

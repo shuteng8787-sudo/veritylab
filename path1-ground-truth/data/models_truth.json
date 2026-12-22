@@ -1,12 +1,12 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-22T14:54:27Z",
+  "generated_at": "2026-12-22T15:08:21Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "2c157f019666a20eacb671bfc66f3ce724c0ea388c48407c83310e89910d8605",
+  "source_sha256": "8a4ee4100bcaac4fdc196c310330990f722d3af3264759c9d757d9e86a6830ec",
   "model_count": 302,
   "models": [
     {
@@ -21,8 +21,8 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.439,
-      "output_usd_per_1m": 1.327,
+      "input_usd_per_1m": 0.475,
+      "output_usd_per_1m": 1.437,
       "updated_at": "2026-12-01"
     },
     {

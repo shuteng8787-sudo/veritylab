@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-22T14:54:27Z",
-  "previous_at": "2026-12-22T14:53:38Z",
+  "generated_at": "2026-12-22T15:08:21Z",
+  "previous_at": "2026-12-22T14:54:27Z",
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 0,
+  "changed_count": 1,
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.439,
+          "new": 0.475
+        },
+        "output_usd_per_1m": {
+          "old": 1.327,
+          "new": 1.437
+        }
+      }
+    }
+  ]
 }
