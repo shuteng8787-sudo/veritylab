@@ -1,0 +1,10 @@
+{
+  "name": "veritylab-ai-pricing-ground-truth",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/main.js",
+  "description": "Lightweight HTTP-only MCP-ready Apify Actor serving SHA-256 provenance-hashed AI model pricing and context limits.",
+  "dependencies": {
+    "apify": "^3.2.0"
+  }
+}

@@ -1,0 +1,67 @@
+# VerityLab Live AI Model Pricing & Context Ground-Truth
+
+> Generated: 2026-12-22T14:54:27Z
+> Models tracked: 302
+> Provenance SHA-256: 2c157f019666a20eacb671bfc66f3ce724c0ea388c48407c83310e89910d8605
+
+Sample (id | provider | ctx | in_$/1M | out_$/1M):
+- amazon/ergo-1.0 | amazon | 1048576 | 1.0 | 3.0
+- amazon/ergo-1.0:batch | amazon | 1048576 | 0.439 | 1.327
+- amazon/ergo-1.0:tee | amazon | 1048576 | 0.85 | 2.65
+- amazon/nova-2-lite-v1 | amazon | 1000000 | 0.33 | 2.75
+- amazon/nova-lite-v1 | amazon | 300000 | 0.06 | 0.24
+- amazon/nova-micro-v1 | amazon | 128000 | 0.035 | 0.14
+- amazon/nova-pro-v1 | amazon | 300000 | 0.8 | 3.2
+- anthropic/claude-fable-5 | anthropic | 1000000 | 10.0 | 50.0
+- anthropic/claude-fable-5.1 | anthropic | 1000000 | 10.0 | 50.0
+- anthropic/claude-fable-5.1:batch | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-fable-5.2 | anthropic | 1000000 | 8.0 | 40.0
+- anthropic/claude-fable-5.2:batch | anthropic | 1000000 | 4.0 | 20.0
+- anthropic/claude-fable-5:batch | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-haiku-4.5 | anthropic | 200000 | 1.0 | 5.0
+- anthropic/claude-haiku-4.5:batch | anthropic | 200000 | 0.5 | 2.5
+- anthropic/claude-haiku-5.5 | anthropic | 1000000 | 0.1 | 0.5
+- anthropic/claude-haiku-5.5:batch | anthropic | 1000000 | 0.05 | 0.25
+- anthropic/claude-mythos-5 | anthropic | 1000000 | 10.0 | 50.0
+- anthropic/claude-mythos-5.1 | anthropic | 1000000 | 10.0 | 50.0
+- anthropic/claude-mythos-5.2 | anthropic | 1000000 | 8.0 | 40.0
+- anthropic/claude-opus-4.1 | anthropic | 200000 | 15.0 | 75.0
+- anthropic/claude-opus-4.1:batch | anthropic | 200000 | 7.5 | 37.5
+- anthropic/claude-opus-4.5 | anthropic | 200000 | 5.0 | 25.0
+- anthropic/claude-opus-4.5:batch | anthropic | 200000 | 2.5 | 12.5
+- anthropic/claude-opus-4.6 | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-opus-4.6:batch | anthropic | 1000000 | 2.5 | 12.5
+- anthropic/claude-opus-4.7 | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-opus-4.7:batch | anthropic | 1000000 | 2.5 | 12.5
+- anthropic/claude-opus-4.8 | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-opus-4.8:batch | anthropic | 1000000 | 2.5 | 12.5
+- anthropic/claude-opus-5 | anthropic | 1000000 | 5.0 | 25.0
+- anthropic/claude-opus-5.5 | anthropic | 1000000 | 4.0 | 20.0
+- anthropic/claude-opus-5.5:batch | anthropic | 1000000 | 2.0 | 10.0
+- anthropic/claude-opus-5.6 | anthropic | 1000000 | 4.0 | 20.0
+- anthropic/claude-opus-5:batch | anthropic | 1000000 | 2.5 | 12.5
+- anthropic/claude-sonnet-4.5 | anthropic | 1000000 | 3.0 | 15.0
+- anthropic/claude-sonnet-4.6 | anthropic | 1000000 | 3.0 | 15.0
+- anthropic/claude-sonnet-4.6:batch | anthropic | 1000000 | 1.5 | 7.5
+- anthropic/claude-sonnet-5 | anthropic | 1000000 | 2.0 | 10.0
+- anthropic/claude-sonnet-5.5 | anthropic | 1000000 | 2.0 | 10.0
+- anthropic/claude-sonnet-5.5:batch | anthropic | 1000000 | 1.0 | 5.0
+- anthropic/claude-sonnet-5.6 | anthropic | 1000000 | 2.0 | 10.0
+- anthropic/claude-sonnet-5:batch | anthropic | 1000000 | 1.0 | 5.0
+- cohere/command-a | cohere | 256000 | 2.5 | 10.0
+- cohere/command-a-plus | cohere | 192000 | 0.3 | 1.5
+- cohere/command-r-08-2024 | cohere | 128000 | 0.15 | 0.6
+- cohere/command-r-plus-08-2024 | cohere | 128000 | 2.5 | 10.0
+- cohere/command-r7b-12-2024 | cohere | 128000 | 0.0375 | 0.15
+- deepseek/deepseek-chat | deepseek | 163840 | 0.2574 | 1.0287
+- deepseek/deepseek-chat-v3-0324 | deepseek | 163840 | 0.25 | 1.0
+- deepseek/deepseek-chat-v3.1 | deepseek | 163840 | 0.25 | 0.95
+- deepseek/deepseek-r1-0528 | deepseek | 163840 | 0.5 | 2.15
+- deepseek/deepseek-v3.1-terminus | deepseek | 163840 | 0.27 | 1.0
+- deepseek/deepseek-v3.2 | deepseek | 163840 | 0.26 | 0.38
+- deepseek/deepseek-v3.2-exp | deepseek | 163840 | 0.27 | 0.41
+- deepseek/deepseek-v4-flash | deepseek | 1048576 | 0.09 | 0.18
+- deepseek/deepseek-v4-flash-0731 | deepseek | 1048576 | 0.06 | 0.18
+- deepseek/deepseek-v4-flash-0731:batch | deepseek | 1048576 | 0.048 | 0.144
+- deepseek/deepseek-v4-flash-vision-exp | deepseek | 1048576 | 0.2156 | 0.6468
+- deepseek/deepseek-v4-pro | deepseek | 1048576 | 0.888188 | 1.5082

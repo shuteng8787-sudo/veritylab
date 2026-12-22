@@ -1,0 +1,32 @@
+name: VerityLab CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test Path 1 (Ground-Truth)
+        run: python -m unittest discover -s path1-ground-truth/tests -v
+
+      - name: Test Path 2 (Trust Oracle)
+        run: python -m unittest discover -s path2-trust-oracle/tests -v
+
+      - name: Test Path 3 (Deterministic Tools)
+        run: node --test path3-deterministic-tools/tests/verifier.test.js

@@ -1,0 +1,28 @@
+{
+  "title": "AI Model Pricing Query",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "provider": {
+      "title": "Provider Filter",
+      "type": "string",
+      "description": "Optional provider prefix (e.g. openai, anthropic, google, deepseek).",
+      "editor": "textfield"
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum number of model records to return.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "snapshotUrl": {
+      "title": "Snapshot URL",
+      "type": "string",
+      "description": "URL of published VerityLab models_truth.json snapshot.",
+      "default": "https://raw.githubusercontent.com/verity-agent-lab/models-ground-truth/main/data/models_truth.json",
+      "editor": "textfield"
+    }
+  }
+}

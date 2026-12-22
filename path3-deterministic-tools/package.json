@@ -1,0 +1,19 @@
+{
+  "name": "@veritylab/agent-verify",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency, ultra-low-token deterministic verifier for MCP manifests, SKILL.md packages, and OpenAPI specs with self-healing fix hints.",
+  "keywords": ["mcp", "agent", "skill", "verifier", "ax", "security"],
+  "files": ["bin", "src", "skills", "README.md", "server.json"],
+  "bin": {
+    "verity-verify": "./bin/cli.js",
+    "verity-verify-mcp": "./src/mcp-server.js"
+  },
+  "scripts": {
+    "test": "node --test tests/verifier.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "project_name": "VerityLab",
+  "project_root": "D:\\赚钱项目",
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "start_time": "05:05",
+    "hard_stop_time": "06:55",
+    "enforce_window_range": ["04:30", "07:30"],
+    "max_total_runtime_seconds": 6300
+  },
+  "limits": {
+    "max_retries": 2,
+    "publish_enabled": false,
+    "step_timeouts_seconds": {
+      "path1_collect": 600,
+      "path1_test": 120,
+      "path2_scan": 900,
+      "path2_test": 120,
+      "path3_test": 120,
+      "path3_selfcheck": 60,
+      "build_site": 120,
+      "publish_if_enabled": 180
+    }
+  },
+  "allocation_first_90d": {
+    "path1_ground_truth": 0.4,
+    "path2_trust_oracle": 0.35,
+    "path3_deterministic_tools": 0.25
+  },
+  "milestones": {
+    "day_30": {
+      "path1_min_models": 50,
+      "path2_min_scanned": 15,
+      "path3_must_pass_tests": true
+    },
+    "day_60": {
+      "path1_min_runs": 45,
+      "path2_min_external_badges": 3,
+      "path3_min_downloads": 50
+    },
+    "day_90": {
+      "path1_min_revenue_usd": 1,
+      "path2_min_stars_or_refs": 30,
+      "path3_min_paid_or_repeat": 1
+    }
+  }
+}

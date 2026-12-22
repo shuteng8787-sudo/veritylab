@@ -1,0 +1,10 @@
+startCommand:
+  type: stdio
+  commandFunction: |-
+    () => ({
+      command: "node",
+      args: ["src/mcp-server.js"]
+    })
+  configSchema:
+    type: object
+    properties: {}

@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "name": "openrouter_models",
+      "url": "https://openrouter.ai/api/v1/models",
+      "type": "openrouter_catalog",
+      "enabled": true,
+      "description": "Public live JSON catalog of frontier & major LLM pricing, context limits, and metadata"
+    },
+    {
+      "name": "litellm_prices",
+      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "type": "litellm_reference",
+      "enabled": true,
+      "description": "Secondary cross-verification reference catalog for model pricing and context limits"
+    }
+  ],
+  "tracked_providers": [
+    "openai",
+    "anthropic",
+    "google",
+    "deepseek",
+    "mistralai",
+    "qwen",
+    "meta-llama",
+    "x-ai",
+    "cohere",
+    "amazon"
+  ],
+  "anomaly_guard": {
+    "min_models": 10,
+    "max_mass_drop_ratio": 0.25,
+    "single_price_drop_threshold": 0.5
+  }
+}

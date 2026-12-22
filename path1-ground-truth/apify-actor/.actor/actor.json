@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "veritylab-ai-pricing-ground-truth",
+  "title": "VerityLab AI Model Pricing & Context Ground-Truth",
+  "description": "Returns ultra-compact, SHA-256 provenance-verified pricing ($/1M tokens) and context limits for major AI models. Optimized for MCP & AI agents.",
+  "version": "0.1",
+  "input": "./input_schema.json"
+}
