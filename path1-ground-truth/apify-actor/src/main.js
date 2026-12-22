@@ -7,7 +7,7 @@ const provider = typeof input.provider === "string" ? input.provider.trim().toLo
 const maxResults = Number.isInteger(input.maxResults) ? input.maxResults : 50;
 const snapshotUrl =
   input.snapshotUrl ||
-  "https://raw.githubusercontent.com/verity-agent-lab/models-ground-truth/main/data/models_truth.json";
+  "https://shuteng8787-sudo.github.io/veritylab/truth/data/models_truth.json";
 
 const res = await fetch(snapshotUrl, {
   headers: { "User-Agent": "VerityLab-ApifyActor/0.1" },

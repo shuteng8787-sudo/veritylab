@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.verity-agent-lab/agent-verify",
+  "name": "io.github.shuteng8787-sudo/agent-verify",
   "description": "Zero-dependency deterministic verifier for MCP manifests and SKILL.md packages with self-healing fix hints.",
   "version": "0.1.0",
   "packages": [

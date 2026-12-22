@@ -21,7 +21,7 @@
       "title": "Snapshot URL",
       "type": "string",
       "description": "URL of published VerityLab models_truth.json snapshot.",
-      "default": "https://raw.githubusercontent.com/verity-agent-lab/models-ground-truth/main/data/models_truth.json",
+      "default": "https://shuteng8787-sudo.github.io/veritylab/truth/data/models_truth.json",
       "editor": "textfield"
     }
   }

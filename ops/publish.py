@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -85,7 +86,12 @@ def main() -> int:
 
     msg = f"chore(auto): daily update {datetime.now().strftime('%Y-%m-%d %H:%M')}"
     subprocess.run([git_bin, "commit", "-m", msg], cwd=str(ROOT_DIR), check=True, timeout=30)
-    push = subprocess.run([git_bin, "push", "origin", "main"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=60)
+    push_env = dict(os.environ)
+    if env.get("HTTP_PROXY"):
+        push_env.setdefault("HTTP_PROXY", env["HTTP_PROXY"])
+    if env.get("HTTPS_PROXY"):
+        push_env.setdefault("HTTPS_PROXY", env["HTTPS_PROXY"])
+    push = subprocess.run([git_bin, "push", "origin", "main"], cwd=str(ROOT_DIR), env=push_env, capture_output=True, text=True, timeout=60)
     if push.returncode != 0:
         print(json.dumps({"ok": False, "published": False, "reason": push.stderr.strip() or push.stdout.strip()}, ensure_ascii=False, indent=2))
         return 1
