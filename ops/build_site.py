@@ -63,6 +63,11 @@ def _render_root_index(truth: dict[str, Any], board: dict[str, Any], built_at: s
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>VerityLab — Deterministic Infrastructure &amp; Trust Oracle for AI Agents</title>
+<meta name="description" content="Neutral open-source AI agent infrastructure: live model pricing ground-truth, MCP/SKILL trust &amp; AX security oracle, and zero-dependency deterministic verifier." />
+<meta property="og:title" content="VerityLab — AI Agent Ground-Truth &amp; Trust Oracle" />
+<meta property="og:description" content="Live AI model pricing registry, MCP/SKILL rug-pull drift detection, and deterministic agent tools." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://shuteng8787-sudo.github.io/veritylab/" />
 <script type="application/ld+json">{json_ld}</script>
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; max-width: 1060px; margin: 2.5rem auto; padding: 0 1.25rem; color: #111827; background: #f9fafb; line-height: 1.55; }}
@@ -200,6 +205,54 @@ def build_all() -> dict[str, Any]:
     (verify_dist / "index.html").write_text(_render_verify_index(built_at), encoding="utf-8")
     _copy_if_exists(p3_root / "skills" / "verity-verify" / "SKILL.md", verify_dist / "SKILL.md")
     _copy_if_exists(p3_root / "server.json", verify_dist / "server.json")
+
+    # SEO & GEO (AI-search discoverability) bundle
+    base_url = "https://shuteng8787-sudo.github.io/veritylab"
+    today = built_at[:10]
+    (DIST_DIR / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: OAI-SearchBot\nAllow: /\n\n"
+        "User-agent: PerplexityBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        f"Sitemap: {base_url}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+    (DIST_DIR / "llms.txt").write_text(
+        "# VerityLab\n\n"
+        "> Neutral, open-source, provenance-hashed infrastructure for AI agents.\n\n"
+        "## Live Pages & Data\n"
+        f"- [Ground-Truth AI Model Pricing]({base_url}/truth/): {truth.get('model_count', 0)} live models (`{base_url}/truth/data/models_truth.json`)\n"
+        f"- [Trust & AX Oracle Leaderboard]({base_url}/trust/): {board.get('total_audited', 0)} audited MCP/SKILL targets (`{base_url}/trust/leaderboard.json`)\n"
+        f"- [verity-agent-verify]({base_url}/verify/): Zero-dependency deterministic verifier & stdio MCP server\n\n"
+        "## Edge API\n"
+        "- Base URL: `https://veritylab-api.veritylab.workers.dev`\n"
+        "- Routes: `/v1/health`, `/v1/models`, `/v1/trust`, `/v1/trust/<slug>`\n",
+        encoding="utf-8",
+    )
+    urls = ["/", "/truth/", "/trust/", "/verify/"]
+    sm_items = "\n".join(f"  <url><loc>{base_url}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    (DIST_DIR / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{sm_items}\n</urlset>\n",
+        encoding="utf-8",
+    )
+    pub_date = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    (DIST_DIR / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>'
+        "<title>VerityLab Telemetry Feed</title>"
+        f"<link>{base_url}/</link>"
+        "<description>Daily AI model pricing ground-truth and MCP/SKILL trust oracle updates.</description>"
+        f"<lastBuildDate>{pub_date}</lastBuildDate>"
+        "<item>"
+        f"<title>Snapshot {today}: {truth.get('model_count', 0)} models, {board.get('total_audited', 0)} audited MCP targets</title>"
+        f"<link>{base_url}/</link><guid>{base_url}/#{today}</guid><pubDate>{pub_date}</pubDate>"
+        f"<description>Clean: {board.get('clean_count', 0)}, Drifts: {board.get('drift_count', 0)}</description>"
+        "</item></channel></rss>\n",
+        encoding="utf-8",
+    )
 
     return {
         "ok": True,

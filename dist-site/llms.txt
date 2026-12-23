@@ -1,0 +1,12 @@
+# VerityLab
+
+> Neutral, open-source, provenance-hashed infrastructure for AI agents.
+
+## Live Pages & Data
+- [Ground-Truth AI Model Pricing](https://shuteng8787-sudo.github.io/veritylab/truth/): 304 live models (`https://shuteng8787-sudo.github.io/veritylab/truth/data/models_truth.json`)
+- [Trust & AX Oracle Leaderboard](https://shuteng8787-sudo.github.io/veritylab/trust/): 153 audited MCP/SKILL targets (`https://shuteng8787-sudo.github.io/veritylab/trust/leaderboard.json`)
+- [verity-agent-verify](https://shuteng8787-sudo.github.io/veritylab/verify/): Zero-dependency deterministic verifier & stdio MCP server
+
+## Edge API
+- Base URL: `https://veritylab-api.veritylab.workers.dev`
+- Routes: `/v1/health`, `/v1/models`, `/v1/trust`, `/v1/trust/<slug>`

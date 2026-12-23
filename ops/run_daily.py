@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
@@ -28,9 +29,24 @@ if hasattr(sys.stderr, "reconfigure"):
 OPS_DIR = Path(__file__).resolve().parent
 ROOT_DIR = OPS_DIR.parent
 CONFIG_FILE = OPS_DIR / "config.json"
+ENV_FILE = ROOT_DIR / ".env"
 REPORTS_DIR = ROOT_DIR / "reports"
 DAILY_DIR = REPORTS_DIR / "daily"
 METRICS_FILE = REPORTS_DIR / "metrics.jsonl"
+
+
+def _load_proxy_env() -> dict[str, str]:
+    env = dict(os.environ)
+    if ENV_FILE.exists():
+        for raw in ENV_FILE.read_text(encoding="utf-8", errors="replace").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            key = k.strip()
+            if key in ("HTTP_PROXY", "HTTPS_PROXY") and key not in env:
+                env[key] = v.strip().strip('"').strip("'")
+    return env
 
 
 def _hm_to_minutes(hm: str) -> int:
@@ -47,11 +63,11 @@ def check_deadline(start_monotonic: float, cfg: dict[str, Any], enforce_window: 
     if enforce_window:
         now = datetime.now()
         cur_min = now.hour * 60 + now.minute
-        win = sched.get("enforce_window_range", ["04:30", "07:30"])
+        win = sched.get("enforce_window_range", ["00:45", "02:30"])
         lo, hi = _hm_to_minutes(win[0]), _hm_to_minutes(win[1])
-        cutoff = _hm_to_minutes(sched.get("hard_stop_time", "06:55"))
+        cutoff = _hm_to_minutes(sched.get("hard_stop_time", "02:15"))
         if lo <= cur_min <= hi and cur_min >= cutoff:
-            return "STOPPED_BY_0655_DEADLINE"
+            return "STOPPED_BY_0215_DEADLINE"
     return None
 
 
@@ -61,6 +77,7 @@ def run_step(
     timeout_sec: int,
     max_retries: int,
     cwd: Path,
+    env: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     last_proc = None
     t0 = time.monotonic()
@@ -71,6 +88,7 @@ def run_step(
             proc = subprocess.run(
                 cmd,
                 cwd=str(cwd),
+                env=env,
                 capture_output=True,
                 text=True,
                 encoding="utf-8",
@@ -136,6 +154,7 @@ def main() -> int:
     date_str = datetime.now().strftime("%Y-%m-%d")
 
     python_bin = sys.executable
+    step_env = _load_proxy_env()
     steps_plan = [
         ("path1_collect", [python_bin, str(ROOT_DIR / "path1-ground-truth" / "collector.py")], ROOT_DIR / "path1-ground-truth"),
         ("path1_test", [python_bin, "-m", "unittest", "discover", "-s", str(ROOT_DIR / "path1-ground-truth" / "tests"), "-v"], ROOT_DIR),
@@ -159,7 +178,7 @@ def main() -> int:
         t_out = int(timeouts.get(name, 300))
         # Data-fetch steps allow max_retries; pure tests run max_retries=0 to fail fast
         step_retries = max_retries if name in ("path1_collect", "path2_scan") else 0
-        res = run_step(name, cmd, t_out, step_retries, cwd)
+        res = run_step(name, cmd, t_out, step_retries, cwd, step_env)
         results.append(res)
 
     finished_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -200,7 +219,7 @@ def main() -> int:
         "",
         f"- **运行状态**：`{status}`",
         f"- **开始 / 结束**：`{started_at}` → `{finished_at}`（总耗时 `{total_sec}s`）",
-        f"- **时间红线保护**：`enforce_window={args.enforce_window}`（硬停线 `06:55 Asia/Shanghai`）",
+        f"- **时间红线保护**：`enforce_window={args.enforce_window}`（`01:00` 启动 / `02:15` 硬停线，为 `02:20` CEO 质检留足窗口）",
         f"- **步骤通过**：**{metric_row['steps_ok']} / {metric_row['steps_total']}**",
         "",
         "## 核心业务指标",
