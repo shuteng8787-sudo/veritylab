@@ -66,6 +66,21 @@ Use this skill to align tables locally. Note: ignore empty lines during parsing.
         self.assertIn("VerityTrust", svg)
         self.assertIn(f"Grade {r['grade']}", svg)
 
+    def test_static_scope_and_metadata_completeness_differentiation(self):
+        bare = {"name": "bare/tool"}
+        complete = {
+            "name": "full/tool",
+            "version": "1.2.0",
+            "description": "Complete metadata MCP tool with clear read-only scope.",
+            "repository": {"url": "https://github.com/acme/tool"},
+            "packages": [{"registryType": "npm", "identifier": "acme-tool"}],
+        }
+        r_bare = scanner.audit_target("bare/tool", "mcp-registry", bare)
+        r_full = scanner.audit_target("full/tool", "mcp-registry", complete)
+        self.assertEqual(r_bare["audit_scope"], "static_metadata_only")
+        self.assertEqual(r_full["audit_scope"], "static_metadata_only")
+        self.assertLess(r_bare["trust_score"], r_full["trust_score"])
+
 
 if __name__ == "__main__":
     unittest.main()

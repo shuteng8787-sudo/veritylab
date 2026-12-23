@@ -135,9 +135,10 @@ def audit_target(
             }
         )
 
-    # 5. AX (Agent Experience) efficiency scoring
+    # 5. AX (Agent Experience) efficiency & static metadata completeness scoring
     est_tokens = estimate_tokens(canonical_text)
     ax_score = 100
+    metadata_gaps: list[str] = []
     if est_tokens > 4000:
         ax_score -= 35
     elif est_tokens > 2000:
@@ -147,9 +148,22 @@ def audit_target(
     if len(canonical_text.strip()) < 40:
         ax_score -= 20
     if isinstance(text_or_manifest, dict):
-        desc = str(text_or_manifest.get("description", ""))
+        desc = str(text_or_manifest.get("description", "")).strip()
         if not desc:
-            ax_score -= 10
+            ax_score -= 12
+            metadata_gaps.append("missing_description")
+        elif len(desc) < 25:
+            ax_score -= 6
+            metadata_gaps.append("short_description")
+        if not text_or_manifest.get("repository"):
+            ax_score -= 5
+            metadata_gaps.append("missing_repository")
+        if not text_or_manifest.get("version"):
+            ax_score -= 5
+            metadata_gaps.append("missing_version")
+        if not any(k in text_or_manifest for k in ("packages", "remotes", "inputSchema")):
+            ax_score -= 5
+            metadata_gaps.append("missing_interface_spec")
         if "fix_hint" in canonical_text or "self-healing" in canonical_text.lower() or "inputSchema" in canonical_text:
             ax_score = min(100, ax_score + 5)
 
@@ -176,7 +190,8 @@ def audit_target(
         grade = "C"
 
     return {
-        "schema_version": "verity-kya-v1",
+        "schema_version": "verity-kya-v2",
+        "audit_scope": "static_metadata_only",
         "id": target_id,
         "slug": slugify(target_id),
         "type": target_type,
@@ -186,6 +201,7 @@ def audit_target(
         "ax_score": max(0, ax_score),
         "trust_score": trust_score,
         "grade": grade,
+        "metadata_gaps": metadata_gaps,
         "rug_pull_drift": rug_pull_drift,
         "findings_count": len(findings),
         "findings": findings,
@@ -378,14 +394,39 @@ def run_scanner(limit: int = 150) -> dict[str, Any]:
     flagged_count = sum(1 for r in records if r["findings_count"] > 0)
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    drift_events_path = DATA_DIR / "drift_events.json"
+    existing_drifts: list[dict[str, Any]] = []
+    if drift_events_path.exists():
+        try:
+            loaded_drifts = json.loads(drift_events_path.read_text(encoding="utf-8"))
+            if isinstance(loaded_drifts, list):
+                existing_drifts = loaded_drifts
+        except Exception:
+            existing_drifts = []
+    new_drifts = [
+        {
+            "detected_at": now_iso,
+            "target_id": r["id"],
+            "prev_sha256": (prev_fps.get(r["id"]) or {}).get("sha256"),
+            "new_sha256": r["sha256"],
+            "status": "open_unreviewed",
+        }
+        for r in records
+        if r["rug_pull_drift"]
+    ]
+    merged_drifts = (new_drifts + existing_drifts)[:500]
+    drift_events_path.write_text(json.dumps(merged_drifts, ensure_ascii=False, indent=2), encoding="utf-8")
+
     leaderboard = {
-        "schema_version": "verity-kya-board-v1",
+        "schema_version": "verity-kya-board-v2",
+        "audit_scope": "static_metadata_only",
         "generated_at": now_iso,
         "live_registry_fetched": live_count,
         "total_audited": len(records),
         "clean_count": clean_count,
         "flagged_count": flagged_count,
         "drift_count": drift_count,
+        "historical_drifts_count": len(merged_drifts),
         "records": records,
     }
 
