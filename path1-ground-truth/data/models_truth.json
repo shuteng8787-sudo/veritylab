@@ -1,12 +1,12 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-23T11:41:58Z",
+  "generated_at": "2026-12-23T17:01:14Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "90ec1131d03e72a2debfb891c96f50494ec17eb319fdc1aa1fc7af8cbc95d013",
+  "source_sha256": "c453d8fae2d3c2b09cebbe748a31a34c1f65162aa1c7cf741fdc536b61631da2",
   "model_count": 305,
   "models": [
     {
@@ -21,8 +21,8 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.448,
-      "output_usd_per_1m": 1.357,
+      "input_usd_per_1m": 0.413,
+      "output_usd_per_1m": 1.239,
       "updated_at": "2026-12-01"
     },
     {
@@ -501,8 +501,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.888188,
-      "output_usd_per_1m": 1.5082,
+      "input_usd_per_1m": 0.82655,
+      "output_usd_per_1m": 1.544,
       "updated_at": "2026-04-24"
     },
     {
@@ -549,16 +549,16 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.019,
-      "output_usd_per_1m": 0.13,
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.1,
       "updated_at": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.027,
-      "output_usd_per_1m": 0.102,
+      "input_usd_per_1m": 0.024,
+      "output_usd_per_1m": 0.091,
       "updated_at": "2026-12-14"
     },
     {
@@ -949,8 +949,8 @@
       "id": "google/gemma-3-4b-it",
       "provider": "google",
       "context_length": 131072,
-      "input_usd_per_1m": 0.04,
-      "output_usd_per_1m": 0.05,
+      "input_usd_per_1m": 0.05,
+      "output_usd_per_1m": 0.1,
       "updated_at": "2025-03-13"
     },
     {

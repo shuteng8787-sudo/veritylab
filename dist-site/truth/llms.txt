@@ -1,12 +1,12 @@
 # VerityLab Live AI Model Pricing & Context Ground-Truth
 
-> Generated: 2026-12-23T11:41:58Z
+> Generated: 2026-12-23T17:01:14Z
 > Models tracked: 305
-> Provenance SHA-256: 90ec1131d03e72a2debfb891c96f50494ec17eb319fdc1aa1fc7af8cbc95d013
+> Provenance SHA-256: c453d8fae2d3c2b09cebbe748a31a34c1f65162aa1c7cf741fdc536b61631da2
 
 Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - amazon/ergo-1.0 | amazon | 1048576 | 1.0 | 3.0
-- amazon/ergo-1.0:batch | amazon | 1048576 | 0.448 | 1.357
+- amazon/ergo-1.0:batch | amazon | 1048576 | 0.413 | 1.239
 - amazon/ergo-1.0:tee | amazon | 1048576 | 0.85 | 2.65
 - amazon/nova-2-lite-v1 | amazon | 1000000 | 0.33 | 2.75
 - amazon/nova-lite-v1 | amazon | 300000 | 0.06 | 0.24

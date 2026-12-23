@@ -28,3 +28,7 @@
 - Sample added: `google/gemini-nano-banana-3:batch`
 - Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
 
+## 2026-12-23T17:01:14Z
+- Added: 0 | Removed: 0 | Changed: 5
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-3-4b-it`
+
