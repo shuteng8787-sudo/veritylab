@@ -63,11 +63,11 @@ def check_deadline(start_monotonic: float, cfg: dict[str, Any], enforce_window: 
     if enforce_window:
         now = datetime.now()
         cur_min = now.hour * 60 + now.minute
-        win = sched.get("enforce_window_range", ["00:45", "02:30"])
+        win = sched.get("enforce_window_range", ["00:45", "03:30"])
         lo, hi = _hm_to_minutes(win[0]), _hm_to_minutes(win[1])
-        cutoff = _hm_to_minutes(sched.get("hard_stop_time", "02:15"))
+        cutoff = _hm_to_minutes(sched.get("hard_stop_time", "03:15"))
         if lo <= cur_min <= hi and cur_min >= cutoff:
-            return "STOPPED_BY_0215_DEADLINE"
+            return "STOPPED_BY_0315_DEADLINE"
     return None
 
 
@@ -219,7 +219,7 @@ def main() -> int:
         "",
         f"- **运行状态**：`{status}`",
         f"- **开始 / 结束**：`{started_at}` → `{finished_at}`（总耗时 `{total_sec}s`）",
-        f"- **时间红线保护**：`enforce_window={args.enforce_window}`（`01:00` 启动 / `02:15` 硬停线，为 `02:20` CEO 质检留足窗口）",
+        f"- **时间红线保护**：`enforce_window={args.enforce_window}`（`01:00` 启动 / `03:15` 硬停线，为 `03:20` CEO 质检留足窗口）",
         f"- **步骤通过**：**{metric_row['steps_ok']} / {metric_row['steps_total']}**",
         "",
         "## 核心业务指标",
