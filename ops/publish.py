@@ -1,4 +1,4 @@
-"""VerityLab auto-publish helper (builds dist-site and optionally pushes to origin main)."""
+"""Unified auto-publish helper (explicit publish_state & fail-closed remote check)."""
 
 from __future__ import annotations
 
@@ -12,8 +12,6 @@ from pathlib import Path
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-if hasattr(sys.stderr, "reconfigure"):
-    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 OPS_DIR = Path(__file__).resolve().parent
 ROOT_DIR = OPS_DIR.parent
@@ -37,54 +35,64 @@ def load_env(path: Path) -> dict[str, str]:
 
 
 def resolve_git() -> str | None:
-    found = shutil.which("git")
-    if found:
-        return found
-    for candidate in (
-        Path(r"C:\Program Files\Git\cmd\git.exe"),
-        Path(r"C:\Program Files (x86)\Git\cmd\git.exe"),
-    ):
-        if candidate.exists():
-            return str(candidate)
-    return None
+    return shutil.which("git") or (
+        r"C:\Program Files\Git\cmd\git.exe" if Path(r"C:\Program Files\Git\cmd\git.exe").exists() else None
+    )
 
 
 def main() -> int:
     site_info = build_site.build_all()
     env = load_env(ENV_FILE)
-    if env.get("PUBLISH_ENABLED", "false").lower() != "true":
-        print(
-            json.dumps(
-                {
-                    "ok": True,
-                    "published": False,
-                    "reason": "PUBLISH_ENABLED is false or .env missing",
-                    "site": site_info,
-                },
-                ensure_ascii=False,
-                indent=2,
-            )
-        )
-        return 0
+    batch_id = os.environ.get("BATCH_ID")
+    if batch_id:
+        sys.path.insert(0, str(ROOT_DIR.parent / "ops"))
+        import pipeline_guard as pg  # noqa: E402
+        pg.write_build_meta(ROOT_DIR / "dist-site", batch_id, datetime.now(pg.SHANGHAI_TZ).strftime("%Y-%m-%d"), ROOT_DIR.name)
 
+    if env.get("PUBLISH_ENABLED", "false").lower() != "true":
+        print(json.dumps({
+            "ok": True,
+            "published": False,
+            "publish_state": "build_only_publish_disabled",
+            "reason": "PUBLISH_ENABLED is false",
+            "batch_id": batch_id,
+            "site": site_info,
+        }, ensure_ascii=False, indent=2))
+        return 0
     git_bin = resolve_git()
     if not git_bin:
-        print(json.dumps({"ok": False, "published": False, "reason": "git binary not found"}, ensure_ascii=False, indent=2))
+        print(json.dumps({
+            "ok": False,
+            "published": False,
+            "publish_state": "failed_push",
+            "reason": "git not found",
+            "batch_id": batch_id,
+        }, ensure_ascii=False, indent=2))
         return 1
-
-    # Check remote origin
     rem = subprocess.run([git_bin, "remote", "get-url", "origin"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=15)
     if rem.returncode != 0:
-        print(json.dumps({"ok": True, "published": False, "reason": "git remote 'origin' not configured yet", "site": site_info}, ensure_ascii=False, indent=2))
-        return 0
-
+        print(json.dumps({
+            "ok": False,
+            "published": False,
+            "publish_state": "blocked_remote_missing",
+            "reason": "PUBLISH_ENABLED is true but remote origin is missing",
+            "batch_id": batch_id,
+            "site": site_info,
+        }, ensure_ascii=False, indent=2))
+        return 1
     subprocess.run([git_bin, "add", "-A"], cwd=str(ROOT_DIR), check=True, timeout=30)
     st = subprocess.run([git_bin, "status", "--porcelain"], cwd=str(ROOT_DIR), capture_output=True, text=True, timeout=15)
     if not st.stdout.strip():
-        print(json.dumps({"ok": True, "published": False, "reason": "no changes to commit", "site": site_info}, ensure_ascii=False, indent=2))
+        print(json.dumps({
+            "ok": True,
+            "published": False,
+            "publish_state": "build_only_no_changes",
+            "reason": "no changes",
+            "batch_id": batch_id,
+            "site": site_info,
+        }, ensure_ascii=False, indent=2))
         return 0
-
-    msg = f"chore(auto): daily update {datetime.now().strftime('%Y-%m-%d %H:%M')}"
+    msg = f"chore(auto): nightly update {datetime.now().strftime('%Y-%m-%d %H:%M')}"
     subprocess.run([git_bin, "commit", "-m", msg], cwd=str(ROOT_DIR), check=True, timeout=30)
     push_env = dict(os.environ)
     if env.get("HTTP_PROXY"):
@@ -93,10 +101,22 @@ def main() -> int:
         push_env.setdefault("HTTPS_PROXY", env["HTTPS_PROXY"])
     push = subprocess.run([git_bin, "push", "origin", "main"], cwd=str(ROOT_DIR), env=push_env, capture_output=True, text=True, timeout=60)
     if push.returncode != 0:
-        print(json.dumps({"ok": False, "published": False, "reason": push.stderr.strip() or push.stdout.strip()}, ensure_ascii=False, indent=2))
+        print(json.dumps({
+            "ok": False,
+            "published": False,
+            "publish_state": "failed_push",
+            "reason": push.stderr.strip() or push.stdout.strip(),
+            "batch_id": batch_id,
+        }, ensure_ascii=False, indent=2))
         return 1
-
-    print(json.dumps({"ok": True, "published": True, "commit": msg, "site": site_info}, ensure_ascii=False, indent=2))
+    print(json.dumps({
+        "ok": True,
+        "published": True,
+        "publish_state": "published_pushed",
+        "commit": msg,
+        "batch_id": batch_id,
+        "site": site_info,
+    }, ensure_ascii=False, indent=2))
     return 0
 
 

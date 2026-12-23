@@ -54,21 +54,13 @@ def _hm_to_minutes(hm: str) -> int:
     return int(h) * 60 + int(m)
 
 
-def check_deadline(start_monotonic: float, cfg: dict[str, Any], enforce_window: bool) -> str | None:
-    sched = cfg.get("schedule", {})
-    max_sec = int(sched.get("max_total_runtime_seconds", 6300))
-    if (time.monotonic() - start_monotonic) >= max_sec:
-        return "STOPPED_BY_MAX_RUNTIME"
+sys.path.insert(0, str(ROOT_DIR.parent / "ops"))
+import pipeline_guard as pg  # noqa: E402
 
-    if enforce_window:
-        now = datetime.now()
-        cur_min = now.hour * 60 + now.minute
-        win = sched.get("enforce_window_range", ["00:45", "03:30"])
-        lo, hi = _hm_to_minutes(win[0]), _hm_to_minutes(win[1])
-        cutoff = _hm_to_minutes(sched.get("hard_stop_time", "03:15"))
-        if lo <= cur_min <= hi and cur_min >= cutoff:
-            return "STOPPED_BY_0315_DEADLINE"
-    return None
+
+def check_deadline(start_monotonic: float, cfg: dict[str, Any], enforce_window: bool, now_dt: datetime | None = None) -> str | None:
+    reason, _ = pg.check_deadline_remaining(start_monotonic, cfg, enforce_window, now_dt=now_dt)
+    return reason
 
 
 def run_step(
@@ -167,19 +159,20 @@ def main() -> int:
         ("publish_if_enabled", [python_bin, str(ROOT_DIR / "ops" / "publish.py")], ROOT_DIR),
     ]
 
-    results: list[dict[str, Any]] = []
-    stop_reason: str | None = None
-    for name, cmd, cwd in steps_plan:
-        reason = check_deadline(start_mono, cfg, args.enforce_window)
-        if reason:
-            stop_reason = reason
-            results.append({"name": name, "ok": False, "skipped": True, "reason": reason, "duration_sec": 0.0, "attempts": 0, "exit_code": None})
-            continue
-        t_out = int(timeouts.get(name, 300))
-        # Data-fetch steps allow max_retries; pure tests run max_retries=0 to fail fast
-        step_retries = max_retries if name in ("path1_collect", "path2_scan") else 0
-        res = run_step(name, cmd, t_out, step_retries, cwd, step_env)
-        results.append(res)
+    plan_with_retries = [
+        (name, cmd, cwd, (max_retries if name in ("path1_collect", "path2_scan") else 0))
+        for name, cmd, cwd in steps_plan
+    ]
+    run_mode = pg.compute_run_mode(args.enforce_window)
+    results, stop_reason, batch_id = pg.execute_gated_plan(
+        plan_with_retries,
+        timeouts,
+        cfg,
+        args.enforce_window,
+        step_env,
+        repo_root=ROOT_DIR,
+    )
+    publish_state = pg.extract_publish_state(results)
 
     finished_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     total_sec = round(time.monotonic() - start_mono, 2)
@@ -196,6 +189,9 @@ def main() -> int:
         "started_at": started_at,
         "finished_at": finished_at,
         "duration_sec": total_sec,
+        "batch_id": batch_id,
+        "run_mode": run_mode,
+        "publish_state": publish_state,
         "enforce_window": args.enforce_window,
         "status": status,
         "steps_ok": sum(1 for r in results if r.get("ok")),

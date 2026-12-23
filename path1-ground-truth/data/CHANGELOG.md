@@ -23,3 +23,8 @@
 - Sample added: `anthropic/claude-opus-5.6:batch, anthropic/claude-sonnet-5.6:batch`
 - Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
 
+## 2026-12-23T11:41:58Z
+- Added: 1 | Removed: 0 | Changed: 8
+- Sample added: `google/gemini-nano-banana-3:batch`
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
+
