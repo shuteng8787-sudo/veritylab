@@ -1,7 +1,7 @@
 {
   "schema_version": "verity-kya-board-v2",
   "audit_scope": "static_metadata_only",
-  "generated_at": "2026-12-23T17:01:19Z",
+  "generated_at": "2026-12-24T17:01:48Z",
   "live_registry_fetched": 150,
   "total_audited": 153,
   "clean_count": 153,
@@ -25,7 +25,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -43,7 +43,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -61,7 +61,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -79,7 +79,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -97,7 +97,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -115,7 +115,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -133,7 +133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -151,7 +151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -169,7 +169,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -187,7 +187,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -205,7 +205,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -223,7 +223,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -241,7 +241,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -259,7 +259,25 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ai.1mv/1mv@2.4.0",
+      "slug": "ai-1mv-1mv-2-4-0",
+      "type": "mcp-registry",
+      "source_url": "https://github.com/1mv-ai/music-video-mcp",
+      "sha256": "b3145036d0d8e9bf4a41f204b0ed416bb9fe7307dca4f26fa14ac0bc18e1307e",
+      "est_tokens": 141,
+      "ax_score": 100,
+      "trust_score": 100,
+      "grade": "A+",
+      "metadata_gaps": [],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -277,7 +295,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -295,7 +313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -313,7 +331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -331,7 +349,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -349,7 +367,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -367,7 +385,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -385,7 +403,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -403,7 +421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -421,7 +439,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -439,7 +457,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -457,7 +475,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -475,7 +493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -495,7 +513,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -513,7 +531,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -531,7 +549,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -549,7 +567,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -567,7 +585,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -585,7 +603,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -603,7 +621,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -623,7 +641,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -643,7 +661,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -651,7 +669,7 @@
       "id": "ag.rainbow/swap@1.0.0",
       "slug": "ag-rainbow-swap-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.4.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "1c157c49865261b4035bd7642a3bc91fbac22459648ff0fb99071a5c86fc6324",
       "est_tokens": 90,
       "ax_score": 95,
@@ -663,27 +681,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "ai.40rty/docs@1.0.0",
-      "slug": "ai-40rty-docs-1-0-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
-      "sha256": "cfdf0529284f01be0a2071b6307d1252b12ae6c60da18b421b9114eeb597cad1",
-      "est_tokens": 92,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -703,7 +701,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -711,7 +709,7 @@
       "id": "agency.lona/trading@2.4.0",
       "slug": "agency-lona-trading-2-4-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "bb87d8f909891d8896822cd88cbec5b247aa6c44ab5c5463b37f48fc17b1e38e",
       "est_tokens": 94,
       "ax_score": 95,
@@ -723,7 +721,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -743,7 +741,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -751,7 +749,7 @@
       "id": "ai.13f/mcp@1.0.0",
       "slug": "ai-13f-mcp-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "e80b52cbc549ffc41ecee4b18a83ce9071d8a5ab6cce6bea9eb54b5956de6811",
       "est_tokens": 95,
       "ax_score": 95,
@@ -763,7 +761,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -783,7 +781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -803,7 +801,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -811,7 +809,7 @@
       "id": "ai.40rty/audit@1.0.0",
       "slug": "ai-40rty-audit-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "ccd8e2e07c3abc90c39c27c95edcfe273649319e6fb818ee81a7288128989749",
       "est_tokens": 97,
       "ax_score": 95,
@@ -823,7 +821,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -843,7 +841,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -863,7 +861,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -883,7 +881,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -891,7 +889,7 @@
       "id": "ai.1club/admin@1.0.0",
       "slug": "ai-1club-admin-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "680207cc855cbd6137e68c9ab9b999cfa39a1589b7482a6d28f757499c5a1f09",
       "est_tokens": 98,
       "ax_score": 95,
@@ -903,7 +901,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -923,7 +921,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -943,7 +941,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -963,7 +961,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -983,7 +981,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1003,7 +1001,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1023,7 +1021,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1043,7 +1041,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1051,7 +1049,7 @@
       "id": "agency.captivation/captivation-agency@1.0.7",
       "slug": "agency-captivation-captivation-agency-1-0-7",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "e9cea205b36e820030222db4934374024ebf9aa68fb22b9e7dcc5d00e7e4527c",
       "est_tokens": 100,
       "ax_score": 95,
@@ -1063,7 +1061,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1083,7 +1081,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1103,7 +1101,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1111,7 +1109,7 @@
       "id": "agency.zoll/ausfuhr@1.0.0",
       "slug": "agency-zoll-ausfuhr-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "a1d888a8e6c311e15d528b74e1840466e7fc0203a7777724b90b8f232d9107aa",
       "est_tokens": 101,
       "ax_score": 95,
@@ -1123,7 +1121,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1143,7 +1141,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1163,7 +1161,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1183,7 +1181,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1191,7 +1189,7 @@
       "id": "ai.0miss/receptionist@1.0.0",
       "slug": "ai-0miss-receptionist-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "aef6571bc85867ee97400a8a719b34134eec57333079904442126763f7514f2e",
       "est_tokens": 104,
       "ax_score": 95,
@@ -1203,7 +1201,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1211,7 +1209,7 @@
       "id": "ai.0si/disclosures@1.0.0",
       "slug": "ai-0si-disclosures-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "87752bf1a46283b5476fe6809857e7d85b89e4202a23b8013e1b2687b9ca0d09",
       "est_tokens": 104,
       "ax_score": 95,
@@ -1223,47 +1221,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "ai.4ai/domains@1.0.0",
-      "slug": "ai-4ai-domains-1-0-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
-      "sha256": "9af55c893779c71f90ad5dc872e3004b36554953f56b47b3b96c3141ed922cfe",
-      "est_tokens": 104,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "ai.4ai/domains@1.2.0",
-      "slug": "ai-4ai-domains-1-2-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
-      "sha256": "02949e0c1e9da746d390b57fb8aba31a07e1d5664d291f5d2cd0e099aba895c0",
-      "est_tokens": 104,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1283,7 +1241,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1303,7 +1261,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1323,7 +1281,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1331,7 +1289,7 @@
       "id": "agency.synapsea/ads@0.1.0",
       "slug": "agency-synapsea-ads-0-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "5043125038780ef2859abbf112f336bd116611f5390391b1a8af6585c84fd5f9",
       "est_tokens": 105,
       "ax_score": 95,
@@ -1343,7 +1301,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1363,7 +1321,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1383,7 +1341,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1403,7 +1361,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1423,7 +1381,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1443,7 +1401,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1463,7 +1421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1471,7 +1429,7 @@
       "id": "ai.01010101/switchcheck@1.0.0",
       "slug": "ai-01010101-switchcheck-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "c7d5bd228cdce1b46cba31133a9b10b10139077d303b2f603f3a177d86f167b6",
       "est_tokens": 108,
       "ax_score": 95,
@@ -1483,7 +1441,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1491,7 +1449,7 @@
       "id": "ai.01010101/tools-capability-map@1.0.0",
       "slug": "ai-01010101-tools-capability-map-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "8915499a659450bdc40b4bb06acec5b9c2da1bf28086a42f98e55a4d9d6f4918",
       "est_tokens": 108,
       "ax_score": 95,
@@ -1503,7 +1461,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1511,7 +1469,7 @@
       "id": "ai.1court.state/court-directory@1.0.1",
       "slug": "ai-1court-state-court-directory-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "68acfeec5056db71c3c3c58815c30294466543b62b2f1f4e3fb9ba551f7b1a38",
       "est_tokens": 108,
       "ax_score": 95,
@@ -1523,7 +1481,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1543,7 +1501,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1563,7 +1521,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1583,7 +1541,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1603,7 +1561,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1623,7 +1581,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1643,7 +1601,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1663,7 +1621,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1683,7 +1641,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1691,7 +1649,7 @@
       "id": "agency.almostimpossible/site@1.0.0",
       "slug": "agency-almostimpossible-site-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.4.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "6f8fe06fcb2b7bd7f129e454db3b14ce51a86351b1875ebf5b5124a425a0045a",
       "est_tokens": 113,
       "ax_score": 95,
@@ -1703,7 +1661,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1711,7 +1669,7 @@
       "id": "agency.thebureauoflostcontext/bureau-public@3.0.0",
       "slug": "agency-thebureauoflostcontext-bureau-public-3-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "25664f1c4352a2d486d2454247f5189c5579466e70396ffd03c0943978669104",
       "est_tokens": 113,
       "ax_score": 95,
@@ -1723,7 +1681,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1731,7 +1689,7 @@
       "id": "ai.28in28/agent-service-desk@1.1.0",
       "slug": "ai-28in28-agent-service-desk-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "420b292c9d5f0b1c85f601c4f9199ce871d6be708548a05e682272c8d9f0cec3",
       "est_tokens": 113,
       "ax_score": 95,
@@ -1743,7 +1701,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1763,7 +1721,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1783,7 +1741,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1803,7 +1761,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1823,7 +1781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1831,7 +1789,7 @@
       "id": "agency.kesey/pretrip@1.0.1",
       "slug": "agency-kesey-pretrip-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "c22b002385383890b412b7de70b0eb8e3686db0d86cffe0e0adf5a0c914fe449",
       "est_tokens": 116,
       "ax_score": 95,
@@ -1843,7 +1801,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1851,7 +1809,7 @@
       "id": "ai.14all/14all@1.0.0",
       "slug": "ai-14all-14all-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "8b2399005a4d152102ee2a3481f0a9c26830def0bbe7653b213415f034439062",
       "est_tokens": 116,
       "ax_score": 95,
@@ -1863,7 +1821,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1883,7 +1841,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1903,7 +1861,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1911,7 +1869,7 @@
       "id": "ai.1club/admin@1.0.1",
       "slug": "ai-1club-admin-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "16f7dfc7be4c14da2f7a6c20195056503e98f478f782c84dc5f5be6467acb8f9",
       "est_tokens": 122,
       "ax_score": 95,
@@ -1923,7 +1881,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1931,7 +1889,7 @@
       "id": "ai.1club/admin@1.0.2",
       "slug": "ai-1club-admin-1-0-2",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "f1a9aca7094593b62320019c70757cfa952dbdfa7a050c20428d530d46a55425",
       "est_tokens": 122,
       "ax_score": 95,
@@ -1943,7 +1901,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1963,7 +1921,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1983,7 +1941,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2003,7 +1961,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2011,7 +1969,7 @@
       "id": "ai.1court.state/court-directory@1.0.0",
       "slug": "ai-1court-state-court-directory-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "aac9ed5ec57550654e8a15bb4a07d23ea9831bf8a8be68e84a5cea82b221708e",
       "est_tokens": 123,
       "ax_score": 95,
@@ -2023,7 +1981,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2043,7 +2001,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2063,7 +2021,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2083,7 +2041,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2103,7 +2061,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2123,7 +2081,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2143,7 +2101,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2163,7 +2121,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2183,7 +2141,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2203,7 +2161,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2211,7 +2169,7 @@
       "id": "agency.granek.signal/signal@1.0.0",
       "slug": "agency-granek-signal-signal-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "15b6c0fdd7726794d6941caca0fcc91c2fe6b7332be0dd1d2147b8be6f651933",
       "est_tokens": 131,
       "ax_score": 95,
@@ -2223,7 +2181,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2231,7 +2189,7 @@
       "id": "agency.justidea/justidea-agency@1.0.0",
       "slug": "agency-justidea-justidea-agency-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "4c99c9e74bf642072e7f415ed0b78e439434592cbf803af482e700c28079aafa",
       "est_tokens": 133,
       "ax_score": 95,
@@ -2243,7 +2201,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2251,7 +2209,7 @@
       "id": "agency.justidea/justidea-agency@1.1.0",
       "slug": "agency-justidea-justidea-agency-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "529aa268f1b27f3cac50fe42867c063fea388e0d903a4389eb8150708de25a86",
       "est_tokens": 133,
       "ax_score": 95,
@@ -2263,7 +2221,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2271,7 +2229,7 @@
       "id": "agency.justidea/justidea-agency@1.2.0",
       "slug": "agency-justidea-justidea-agency-1-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "2b51e809ead4a6812f519356edcd7b052dcb5ac05945fe68888f0b55f915b108",
       "est_tokens": 133,
       "ax_score": 95,
@@ -2283,7 +2241,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.ovation/properties@0.2.1",
+      "slug": "ae-ovation-properties-0-2-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.4.0",
+      "sha256": "05551d438621a5f60b9c76014013e50d6556575f02c6600505a3fab65c045543",
+      "est_tokens": 134,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2303,7 +2281,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2323,7 +2301,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2343,7 +2321,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2363,7 +2341,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2383,7 +2361,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2403,7 +2381,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2411,7 +2389,7 @@
       "id": "ai.1clickwebsite/mcp@1.0.0",
       "slug": "ai-1clickwebsite-mcp-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "9c5031cd2bf3ee3658b9ef22cd4ce63deed9b5916e923ee2001eb6751dc4aaf9",
       "est_tokens": 136,
       "ax_score": 95,
@@ -2423,7 +2401,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2443,7 +2421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2463,7 +2441,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2483,7 +2461,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2503,7 +2481,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2523,7 +2501,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2543,7 +2521,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2563,7 +2541,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2583,7 +2561,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2603,7 +2581,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2623,7 +2601,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2643,7 +2621,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2663,7 +2641,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2683,7 +2661,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2703,7 +2681,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2711,7 +2689,7 @@
       "id": "ai.0si/disclosures@1.0.1",
       "slug": "ai-0si-disclosures-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "5d2d23a75cd2f9e21639e3e716341eb9b103ddd236e995cc0b1aab9abba65816",
       "est_tokens": 155,
       "ax_score": 95,
@@ -2723,7 +2701,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2743,7 +2721,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2763,7 +2741,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2783,7 +2761,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2803,7 +2781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2823,7 +2801,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2831,7 +2809,7 @@
       "id": "agency.thirdhemisphere/ai-authority-index@1.0.0",
       "slug": "agency-thirdhemisphere-ai-authority-index-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "b0a81445c6d82a05ab7ecca374b5785816616622d8188bfcff784f23936dd1ae",
       "est_tokens": 167,
       "ax_score": 95,
@@ -2843,7 +2821,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.nerd/data@2.3.0",
+      "slug": "aero-nerd-data-2-3-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.4.0",
+      "sha256": "d5bf64fa6a29cceaedcc39220d124ff1a93d32f92faf9958740980018eeee0fa",
+      "est_tokens": 210,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2851,7 +2849,7 @@
       "id": "ai.2kw/mcp-server@6.3.0",
       "slug": "ai-2kw-mcp-server-6-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "3cc31e9b5c9efced1562ef568fdb04155881ce714d18febfba8f3a2afd38538e",
       "est_tokens": 210,
       "ax_score": 95,
@@ -2863,7 +2861,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2871,7 +2869,7 @@
       "id": "ai.2kw/mcp-server@7.3.2",
       "slug": "ai-2kw-mcp-server-7-3-2",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "89c94c9ec15964057a6c9fa2b2b36a927e6edf33a998d68e3ed418ec7ad9cf78",
       "est_tokens": 210,
       "ax_score": 95,
@@ -2883,7 +2881,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2891,7 +2889,7 @@
       "id": "ai.2kw/mcp-server@8.0.3",
       "slug": "ai-2kw-mcp-server-8-0-3",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "7346dca1d56ebb7c58f64575c3123e54e9a27a15ab894163b1cf4d9183ed0e29",
       "est_tokens": 210,
       "ax_score": 95,
@@ -2903,7 +2901,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2911,7 +2909,7 @@
       "id": "ai.2kw/mcp-server@8.5.3",
       "slug": "ai-2kw-mcp-server-8-5-3",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=agency.almostimpossible%2Fsite%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ag.kaswari%2Fkaswari-ag%3A1.0.0",
       "sha256": "d09c1565e100b119039fea5c577131da0a127c5fc9132b558992279227998919",
       "est_tokens": 210,
       "ax_score": 95,
@@ -2923,7 +2921,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2943,7 +2941,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2963,7 +2961,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2983,7 +2981,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -3004,7 +3002,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-23T17:01:19Z"
+      "audited_at": "2026-12-24T17:01:48Z"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T17:01:14Z",
-  "previous_at": "2026-12-23T11:41:58Z",
+  "generated_at": "2026-12-24T17:01:42Z",
+  "previous_at": "2026-12-23T17:01:14Z",
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 5,
+  "changed_count": 6,
   "added": [],
   "removed": [],
   "changed": [
@@ -11,12 +11,12 @@
       "id": "amazon/ergo-1.0:batch",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.448,
-          "new": 0.413
+          "old": 0.413,
+          "new": 0.485
         },
         "output_usd_per_1m": {
-          "old": 1.357,
-          "new": 1.239
+          "old": 1.239,
+          "new": 1.466
         }
       }
     },
@@ -24,51 +24,60 @@
       "id": "deepseek/deepseek-v4-pro",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.888188,
-          "new": 0.82655
+          "old": 0.82655,
+          "new": 0.87894
         },
         "output_usd_per_1m": {
-          "old": 1.5082,
-          "new": 1.544
+          "old": 1.544,
+          "new": 1.5146
         }
       }
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.019,
+          "old": 0.3,
+          "new": 0.21
+        },
+        "output_usd_per_1m": {
+          "old": 1.2,
+          "new": 1.1
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.55,
+          "new": 0.21
+        },
+        "output_usd_per_1m": {
+          "old": 1.4,
+          "new": 1.1
+        }
+      }
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.05,
           "new": 0.02
         },
         "output_usd_per_1m": {
-          "old": 0.13,
-          "new": 0.1
+          "old": 0.08,
+          "new": 0.04
         }
       }
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "id": "qwen/qwen3.5-35b-a3b",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.027,
-          "new": 0.024
-        },
-        "output_usd_per_1m": {
-          "old": 0.102,
-          "new": 0.091
-        }
-      }
-    },
-    {
-      "id": "google/gemma-3-4b-it",
-      "changes": {
-        "input_usd_per_1m": {
-          "old": 0.04,
-          "new": 0.05
-        },
-        "output_usd_per_1m": {
-          "old": 0.05,
-          "new": 0.1
+          "old": 0.15,
+          "new": 0.14
         }
       }
     }

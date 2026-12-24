@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>VerityLab — Live AI Model Pricing & Context Registry</title>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "VerityLab Live AI Model Pricing & Context Ground-Truth Registry", "description": "Machine-native, SHA-256 provenance-hashed pricing and context limits for major AI models.", "dateModified": "2026-12-23T17:01:14Z", "variableMeasured": ["input_usd_per_1m", "output_usd_per_1m", "context_length"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "VerityLab Live AI Model Pricing & Context Ground-Truth Registry", "description": "Machine-native, SHA-256 provenance-hashed pricing and context limits for major AI models.", "dateModified": "2026-12-24T17:01:42Z", "variableMeasured": ["input_usd_per_1m", "output_usd_per_1m", "context_length"]}</script>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; max-width: 1120px; margin: 2rem auto; padding: 0 1rem; color: #111827; background: #f9fafb; }
   h1 { font-size: 1.5rem; margin-bottom: .25rem; }
@@ -18,14 +18,14 @@
 </head>
 <body>
 <h1>VerityLab — Live AI Model Pricing & Context Ground-Truth</h1>
-<p class="meta">Updated: <code>2026-12-23T17:01:14Z</code> · Models tracked: <strong>305</strong> · Provenance SHA-256: <code>c453d8fae2d3c2b0…</code></p>
+<p class="meta">Updated: <code>2026-12-24T17:01:42Z</code> · Models tracked: <strong>305</strong> · Provenance SHA-256: <code>a89f17445b73eb73…</code></p>
 <p class="meta">Machine-readable JSON: <code>data/models_truth.json</code> · Coding-agent index: <code>llms.txt</code></p>
 <input id="q" type="search" placeholder="Filter by model id or provider..." oninput="filterRows()" />
 <table id="tbl">
   <thead><tr><th>Model ID</th><th>Provider</th><th class="num">Context</th><th class="num">Input $/1M</th><th class="num">Output $/1M</th></tr></thead>
   <tbody>
 <tr><td><code>amazon/ergo-1.0</code></td><td>amazon</td><td class='num'>1,048,576</td><td class='num'>$1</td><td class='num'>$3</td></tr>
-<tr><td><code>amazon/ergo-1.0:batch</code></td><td>amazon</td><td class='num'>1,048,576</td><td class='num'>$0.413</td><td class='num'>$1.239</td></tr>
+<tr><td><code>amazon/ergo-1.0:batch</code></td><td>amazon</td><td class='num'>1,048,576</td><td class='num'>$0.485</td><td class='num'>$1.466</td></tr>
 <tr><td><code>amazon/ergo-1.0:tee</code></td><td>amazon</td><td class='num'>1,048,576</td><td class='num'>$0.85</td><td class='num'>$2.65</td></tr>
 <tr><td><code>amazon/nova-2-lite-v1</code></td><td>amazon</td><td class='num'>1,000,000</td><td class='num'>$0.33</td><td class='num'>$2.75</td></tr>
 <tr><td><code>amazon/nova-lite-v1</code></td><td>amazon</td><td class='num'>300,000</td><td class='num'>$0.06</td><td class='num'>$0.24</td></tr>
@@ -85,15 +85,15 @@
 <tr><td><code>deepseek/deepseek-v4-flash-0731</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.06</td><td class='num'>$0.18</td></tr>
 <tr><td><code>deepseek/deepseek-v4-flash-0731:batch</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.048</td><td class='num'>$0.144</td></tr>
 <tr><td><code>deepseek/deepseek-v4-flash-vision-exp</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.2156</td><td class='num'>$0.6468</td></tr>
-<tr><td><code>deepseek/deepseek-v4-pro</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.8266</td><td class='num'>$1.544</td></tr>
+<tr><td><code>deepseek/deepseek-v4-pro</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.8789</td><td class='num'>$1.515</td></tr>
 <tr><td><code>deepseek/deepseek-v4-pro-0813</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.66</td><td class='num'>$1.98</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.13</td><td class='num'>$0.59</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash-1017</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.098</td><td class='num'>$0.294</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash-1017:batch</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.035</td><td class='num'>$0.149</td></tr>
-<tr><td><code>deepseek/deepseek-v4.1-flash-1017:tee</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.3</td><td class='num'>$1.2</td></tr>
+<tr><td><code>deepseek/deepseek-v4.1-flash-1017:tee</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.21</td><td class='num'>$1.1</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash-1214</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.02</td><td class='num'>$0.1</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash-1214:batch</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.024</td><td class='num'>$0.091</td></tr>
-<tr><td><code>deepseek/deepseek-v4.1-flash-1214:tee</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.55</td><td class='num'>$1.4</td></tr>
+<tr><td><code>deepseek/deepseek-v4.1-flash-1214:tee</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.21</td><td class='num'>$1.1</td></tr>
 <tr><td><code>deepseek/deepseek-v4.1-flash:batch</code></td><td>deepseek</td><td class='num'>1,048,576</td><td class='num'>$0.05</td><td class='num'>$0.15</td></tr>
 <tr><td><code>google/gemini-2.5-flash-image</code></td><td>google</td><td class='num'>32,768</td><td class='num'>$0.3</td><td class='num'>$2.5</td></tr>
 <tr><td><code>google/gemini-2.5-flash-lite</code></td><td>google</td><td class='num'>1,048,576</td><td class='num'>$0.1</td><td class='num'>$0.4</td></tr>
@@ -152,7 +152,7 @@
 <tr><td><code>google/lyria-3-pro-preview</code></td><td>google</td><td class='num'>1,048,576</td><td class='num'>$0</td><td class='num'>$0</td></tr>
 <tr><td><code>google/lyria-4</code></td><td>google</td><td class='num'>1,048,576</td><td class='num'>$0</td><td class='num'>$0</td></tr>
 <tr><td><code>meta-llama/llama-3.1-70b-instruct</code></td><td>meta-llama</td><td class='num'>131,072</td><td class='num'>$0.72</td><td class='num'>$0.72</td></tr>
-<tr><td><code>meta-llama/llama-3.1-8b-instruct</code></td><td>meta-llama</td><td class='num'>131,072</td><td class='num'>$0.05</td><td class='num'>$0.08</td></tr>
+<tr><td><code>meta-llama/llama-3.1-8b-instruct</code></td><td>meta-llama</td><td class='num'>131,072</td><td class='num'>$0.02</td><td class='num'>$0.04</td></tr>
 <tr><td><code>meta-llama/llama-3.2-3b-instruct</code></td><td>meta-llama</td><td class='num'>131,072</td><td class='num'>$0.05</td><td class='num'>$0.33</td></tr>
 <tr><td><code>meta-llama/llama-3.3-70b-instruct</code></td><td>meta-llama</td><td class='num'>131,072</td><td class='num'>$0.59</td><td class='num'>$0.79</td></tr>
 <tr><td><code>meta-llama/llama-4-maverick</code></td><td>meta-llama</td><td class='num'>524,288</td><td class='num'>$0.35</td><td class='num'>$1</td></tr>
