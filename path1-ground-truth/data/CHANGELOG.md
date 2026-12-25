@@ -36,3 +36,7 @@
 - Added: 0 | Removed: 0 | Changed: 6
 - Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1017:tee, deepseek/deepseek-v4.1-flash-1214:tee, meta-llama/llama-3.1-8b-instruct`
 
+## 2026-12-25T17:02:16Z
+- Added: 0 | Removed: 0 | Changed: 5
+- Sample changed: `deepseek/deepseek-v4-pro, deepseek/deepseek-v4-pro-0813, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-31b-it`
+
