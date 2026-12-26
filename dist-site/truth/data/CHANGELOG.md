@@ -40,3 +40,8 @@
 - Added: 0 | Removed: 0 | Changed: 5
 - Sample changed: `deepseek/deepseek-v4-pro, deepseek/deepseek-v4-pro-0813, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-31b-it`
 
+## 2026-12-26T17:02:00Z
+- Added: 2 | Removed: 0 | Changed: 9
+- Sample added: `qwen/qwen3-30b-a3b-instruct-2507:tee, qwen/qwen3-coder-next:tee`
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch`
+

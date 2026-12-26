@@ -1,13 +1,13 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-25T17:02:16Z",
+  "generated_at": "2026-12-26T17:02:00Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "91c350bc95617e436a9b05784d442ae54d57fa567eb54bbe7e86231d56c1ec59",
-  "model_count": 305,
+  "source_sha256": "5cf5e34f51ff9e04668b7a0b9790daa04feb043eadb1914b1b9659b8dbf2ac9f",
+  "model_count": 307,
   "models": [
     {
       "id": "amazon/ergo-1.0",
@@ -21,8 +21,8 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.485,
-      "output_usd_per_1m": 1.466,
+      "input_usd_per_1m": 0.5,
+      "output_usd_per_1m": 1.286,
       "updated_at": "2026-12-01"
     },
     {
@@ -517,16 +517,16 @@
       "id": "deepseek/deepseek-v4.1-flash",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.13,
-      "output_usd_per_1m": 0.59,
+      "input_usd_per_1m": 0.05,
+      "output_usd_per_1m": 0.24,
       "updated_at": "2026-09-10"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.098,
-      "output_usd_per_1m": 0.294,
+      "input_usd_per_1m": 0.045,
+      "output_usd_per_1m": 0.25,
       "updated_at": "2026-10-17"
     },
     {
@@ -549,16 +549,16 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.013,
-      "output_usd_per_1m": 0.21,
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.1,
       "updated_at": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.027,
-      "output_usd_per_1m": 0.159,
+      "input_usd_per_1m": 0.026,
+      "output_usd_per_1m": 0.151,
       "updated_at": "2026-12-14"
     },
     {
@@ -957,8 +957,8 @@
       "id": "google/gemma-4-26b-a4b-it",
       "provider": "google",
       "context_length": 262144,
-      "input_usd_per_1m": 0.075,
-      "output_usd_per_1m": 0.225,
+      "input_usd_per_1m": 0.05625,
+      "output_usd_per_1m": 0.16875,
       "updated_at": "2026-04-03"
     },
     {
@@ -982,7 +982,7 @@
       "provider": "google",
       "context_length": 262144,
       "input_usd_per_1m": 0.069,
-      "output_usd_per_1m": 0.115,
+      "output_usd_per_1m": 0.116,
       "updated_at": "2026-04-02"
     },
     {
@@ -2053,8 +2053,16 @@
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
       "provider": "qwen",
       "context_length": 262144,
-      "input_usd_per_1m": 0.1,
+      "input_usd_per_1m": 0.09,
       "output_usd_per_1m": 0.3,
+      "updated_at": "2025-07-29"
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "provider": "qwen",
+      "context_length": 262144,
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.32,
       "updated_at": "2025-07-29"
     },
     {
@@ -2094,6 +2102,14 @@
       "provider": "qwen",
       "context_length": 262144,
       "input_usd_per_1m": 0.12,
+      "output_usd_per_1m": 0.8,
+      "updated_at": "2026-02-04"
+    },
+    {
+      "id": "qwen/qwen3-coder-next:tee",
+      "provider": "qwen",
+      "context_length": 262144,
+      "input_usd_per_1m": 0.11,
       "output_usd_per_1m": 0.8,
       "updated_at": "2026-02-04"
     },
@@ -2165,8 +2181,8 @@
       "id": "qwen/qwen3.5-397b-a17b",
       "provider": "qwen",
       "context_length": 262144,
-      "input_usd_per_1m": 0.45,
-      "output_usd_per_1m": 3.0,
+      "input_usd_per_1m": 0.5,
+      "output_usd_per_1m": 3.6,
       "updated_at": "2026-02-16"
     },
     {

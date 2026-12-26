@@ -1,35 +1,51 @@
 {
-  "generated_at": "2026-12-25T17:02:16Z",
-  "previous_at": "2026-12-24T17:01:42Z",
-  "added_count": 0,
+  "generated_at": "2026-12-26T17:02:00Z",
+  "previous_at": "2026-12-25T17:02:16Z",
+  "added_count": 2,
   "removed_count": 0,
-  "changed_count": 5,
-  "added": [],
+  "changed_count": 9,
+  "added": [
+    "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "qwen/qwen3-coder-next:tee"
+  ],
   "removed": [],
   "changed": [
     {
-      "id": "deepseek/deepseek-v4-pro",
+      "id": "amazon/ergo-1.0:batch",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.87894,
-          "new": 0.89
+          "old": 0.485,
+          "new": 0.5
         },
         "output_usd_per_1m": {
-          "old": 1.5146,
-          "new": 1.5069
+          "old": 1.466,
+          "new": 1.286
         }
       }
     },
     {
-      "id": "deepseek/deepseek-v4-pro-0813",
+      "id": "deepseek/deepseek-v4.1-flash",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.66,
-          "new": 1.32
+          "old": 0.13,
+          "new": 0.05
         },
         "output_usd_per_1m": {
-          "old": 1.98,
-          "new": 3.96
+          "old": 0.59,
+          "new": 0.24
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.098,
+          "new": 0.045
+        },
+        "output_usd_per_1m": {
+          "old": 0.294,
+          "new": 0.25
         }
       }
     },
@@ -37,12 +53,12 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.02,
-          "new": 0.013
+          "old": 0.013,
+          "new": 0.02
         },
         "output_usd_per_1m": {
-          "old": 0.1,
-          "new": 0.21
+          "old": 0.21,
+          "new": 0.1
         }
       }
     },
@@ -50,25 +66,56 @@
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "changes": {
         "input_usd_per_1m": {
-          "old": 0.024,
-          "new": 0.027
+          "old": 0.027,
+          "new": 0.026
         },
         "output_usd_per_1m": {
-          "old": 0.091,
-          "new": 0.159
+          "old": 0.159,
+          "new": 0.151
+        }
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.075,
+          "new": 0.05625
+        },
+        "output_usd_per_1m": {
+          "old": 0.225,
+          "new": 0.16875
         }
       }
     },
     {
       "id": "google/gemma-4-31b-it",
       "changes": {
+        "output_usd_per_1m": {
+          "old": 0.115,
+          "new": 0.116
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "changes": {
         "input_usd_per_1m": {
-          "old": 0.2,
-          "new": 0.069
+          "old": 0.1,
+          "new": 0.09
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.45,
+          "new": 0.5
         },
         "output_usd_per_1m": {
-          "old": 0.4,
-          "new": 0.115
+          "old": 3.0,
+          "new": 3.6
         }
       }
     }
