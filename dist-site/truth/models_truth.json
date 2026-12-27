@@ -1,13 +1,13 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-26T17:02:00Z",
+  "generated_at": "2026-12-27T17:01:42Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "5cf5e34f51ff9e04668b7a0b9790daa04feb043eadb1914b1b9659b8dbf2ac9f",
-  "model_count": 307,
+  "source_sha256": "da66d841b63028243ecd013787ea02ce32e8045e09958b4b5cd8d1cede53d590",
+  "model_count": 311,
   "models": [
     {
       "id": "amazon/ergo-1.0",
@@ -21,16 +21,16 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.5,
-      "output_usd_per_1m": 1.286,
+      "input_usd_per_1m": 0.485,
+      "output_usd_per_1m": 1.466,
       "updated_at": "2026-12-01"
     },
     {
       "id": "amazon/ergo-1.0:tee",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.85,
-      "output_usd_per_1m": 2.65,
+      "input_usd_per_1m": 1.6,
+      "output_usd_per_1m": 5.05,
       "updated_at": "2026-12-01"
     },
     {
@@ -466,6 +466,14 @@
       "updated_at": "2025-09-29"
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "provider": "deepseek",
+      "context_length": 163840,
+      "input_usd_per_1m": 1.42,
+      "output_usd_per_1m": 4.7,
+      "updated_at": "2025-12-01"
+    },
+    {
       "id": "deepseek/deepseek-v4-flash",
       "provider": "deepseek",
       "context_length": 1048576,
@@ -525,8 +533,8 @@
       "id": "deepseek/deepseek-v4.1-flash-1017",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.045,
-      "output_usd_per_1m": 0.25,
+      "input_usd_per_1m": 0.04,
+      "output_usd_per_1m": 0.3,
       "updated_at": "2026-10-17"
     },
     {
@@ -541,24 +549,24 @@
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.21,
-      "output_usd_per_1m": 1.1,
+      "input_usd_per_1m": 0.3,
+      "output_usd_per_1m": 1.2,
       "updated_at": "2026-10-17"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.02,
-      "output_usd_per_1m": 0.1,
+      "input_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.6,
       "updated_at": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.026,
-      "output_usd_per_1m": 0.151,
+      "input_usd_per_1m": 0.016,
+      "output_usd_per_1m": 0.093,
       "updated_at": "2026-12-14"
     },
     {
@@ -942,7 +950,7 @@
       "provider": "google",
       "context_length": 131072,
       "input_usd_per_1m": 0.08,
-      "output_usd_per_1m": 0.16,
+      "output_usd_per_1m": 0.45,
       "updated_at": "2025-03-12"
     },
     {
@@ -997,8 +1005,8 @@
       "id": "google/gemma-4-31b-it:tee",
       "provider": "google",
       "context_length": 262144,
-      "input_usd_per_1m": 0.096,
-      "output_usd_per_1m": 0.296,
+      "input_usd_per_1m": 0.095,
+      "output_usd_per_1m": 0.29,
       "updated_at": "2026-04-02"
     },
     {
@@ -1190,6 +1198,14 @@
       "provider": "mistralai",
       "context_length": 131072,
       "input_usd_per_1m": 0.029,
+      "output_usd_per_1m": 0.03,
+      "updated_at": "2024-07-19"
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "provider": "mistralai",
+      "context_length": 131072,
+      "input_usd_per_1m": 0.03,
       "output_usd_per_1m": 0.03,
       "updated_at": "2024-07-19"
     },
@@ -1970,6 +1986,14 @@
       "updated_at": "2025-08-05"
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "provider": "openai",
+      "context_length": 131072,
+      "input_usd_per_1m": 0.12,
+      "output_usd_per_1m": 0.5,
+      "updated_at": "2025-08-05"
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "provider": "openai",
       "context_length": 131072,
@@ -2138,6 +2162,14 @@
       "updated_at": "2025-10-06"
     },
     {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "provider": "qwen",
+      "context_length": 262144,
+      "input_usd_per_1m": 0.17,
+      "output_usd_per_1m": 0.65,
+      "updated_at": "2025-10-06"
+    },
+    {
       "id": "qwen/qwen3-vl-8b-instruct",
       "provider": "qwen",
       "context_length": 262144,
@@ -2301,8 +2333,8 @@
       "id": "qwen/qwen3.8-27b",
       "provider": "qwen",
       "context_length": 1024000,
-      "input_usd_per_1m": 0.06,
-      "output_usd_per_1m": 1.96,
+      "input_usd_per_1m": 0.04,
+      "output_usd_per_1m": 2.3,
       "updated_at": "2026-08-14"
     },
     {

@@ -1,13 +1,13 @@
 # VerityLab Live AI Model Pricing & Context Ground-Truth
 
-> Generated: 2026-12-26T17:02:00Z
-> Models tracked: 307
-> Provenance SHA-256: 5cf5e34f51ff9e04668b7a0b9790daa04feb043eadb1914b1b9659b8dbf2ac9f
+> Generated: 2026-12-27T17:01:42Z
+> Models tracked: 311
+> Provenance SHA-256: da66d841b63028243ecd013787ea02ce32e8045e09958b4b5cd8d1cede53d590
 
 Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - amazon/ergo-1.0 | amazon | 1048576 | 1.0 | 3.0
-- amazon/ergo-1.0:batch | amazon | 1048576 | 0.5 | 1.286
-- amazon/ergo-1.0:tee | amazon | 1048576 | 0.85 | 2.65
+- amazon/ergo-1.0:batch | amazon | 1048576 | 0.485 | 1.466
+- amazon/ergo-1.0:tee | amazon | 1048576 | 1.6 | 5.05
 - amazon/nova-2-lite-v1 | amazon | 1000000 | 0.33 | 2.75
 - amazon/nova-lite-v1 | amazon | 300000 | 0.06 | 0.24
 - amazon/nova-micro-v1 | amazon | 128000 | 0.035 | 0.14
@@ -62,6 +62,6 @@ Sample (id | provider | ctx | in_$/1M | out_$/1M):
 - deepseek/deepseek-v3.1-terminus | deepseek | 163840 | 0.27 | 1.0
 - deepseek/deepseek-v3.2 | deepseek | 163840 | 0.26 | 0.38
 - deepseek/deepseek-v3.2-exp | deepseek | 163840 | 0.27 | 0.41
+- deepseek/deepseek-v3.2:tee | deepseek | 163840 | 1.42 | 4.7
 - deepseek/deepseek-v4-flash | deepseek | 1048576 | 0.09 | 0.18
 - deepseek/deepseek-v4-flash-0731 | deepseek | 1048576 | 0.06 | 0.18
-- deepseek/deepseek-v4-flash-0731:batch | deepseek | 1048576 | 0.048 | 0.144

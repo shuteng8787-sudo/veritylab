@@ -45,3 +45,8 @@
 - Sample added: `qwen/qwen3-30b-a3b-instruct-2507:tee, qwen/qwen3-coder-next:tee`
 - Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4.1-flash, deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch`
 
+## 2026-12-27T17:01:42Z
+- Added: 4 | Removed: 0 | Changed: 9
+- Sample added: `deepseek/deepseek-v3.2:tee, mistralai/mistral-nemo:tee, openai/gpt-oss-120b:tee, qwen/qwen3-vl-30b-a3b-instruct:tee`
+- Sample changed: `amazon/ergo-1.0:batch, amazon/ergo-1.0:tee, deepseek/deepseek-v4.1-flash-1017, deepseek/deepseek-v4.1-flash-1017:tee, deepseek/deepseek-v4.1-flash-1214`
+

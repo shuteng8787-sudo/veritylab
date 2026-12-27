@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="20" role="img" aria-label="VerityTrust: Grade A+ · 124 tok">
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r"><rect width="222" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="91" height="20" fill="#1f2937"/>
+    <rect x="91" width="131" height="20" fill="#16a34a"/>
+    <rect width="222" height="20" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">
+    <text x="45.4" y="14">VerityTrust</text>
+    <text x="156.4" y="14">Grade A+ · 124 tok</text>
+  </g>
+</svg>
