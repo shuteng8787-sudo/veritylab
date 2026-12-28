@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
+
+SHANGHAI_TZ = timezone(timedelta(hours=8), name="Asia/Shanghai")
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -38,7 +40,7 @@ def main() -> int:
                 continue
 
     recent = rows[-7:]
-    now = datetime.now()
+    now = datetime.now(SHANGHAI_TZ)
     iso_year, iso_week, _ = now.isocalendar()
     week_id = f"{iso_year}-W{iso_week:02d}"
 

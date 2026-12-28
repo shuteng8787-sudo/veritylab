@@ -142,8 +142,8 @@ def main() -> int:
     max_retries = int(limits.get("max_retries", 2))
 
     start_mono = time.monotonic()
-    started_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    date_str = datetime.now().strftime("%Y-%m-%d")
+    started_at = pg.now_shanghai().strftime("%Y-%m-%d %H:%M:%S")
+    date_str = pg.now_shanghai().strftime("%Y-%m-%d")
 
     python_bin = sys.executable
     step_env = _load_proxy_env()
@@ -174,7 +174,7 @@ def main() -> int:
     )
     publish_state = pg.extract_publish_state(results)
 
-    finished_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    finished_at = pg.now_shanghai().strftime("%Y-%m-%d %H:%M:%S")
     total_sec = round(time.monotonic() - start_mono, 2)
 
     p1_data = _try_parse_json(next((r["stdout"] for r in results if r["name"] == "path1_collect" and r.get("ok")), ""))
