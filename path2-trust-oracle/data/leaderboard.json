@@ -1,10 +1,10 @@
 {
   "schema_version": "verity-kya-board-v2",
   "audit_scope": "static_metadata_only",
-  "generated_at": "2026-12-29T17:04:28Z",
-  "live_registry_fetched": 100,
-  "total_audited": 103,
-  "clean_count": 103,
+  "generated_at": "2026-12-29T17:18:46Z",
+  "live_registry_fetched": 150,
+  "total_audited": 153,
+  "clean_count": 153,
   "flagged_count": 0,
   "drift_count": 0,
   "historical_drifts_count": 0,
@@ -25,7 +25,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -43,7 +43,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -61,7 +61,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -79,7 +79,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -97,7 +97,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -115,7 +115,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -133,7 +133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -151,7 +151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -169,7 +169,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -187,7 +187,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -205,7 +205,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -223,7 +223,43 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.datadubai/dubai-real-estate@1.1.0",
+      "slug": "ae-datadubai-dubai-real-estate-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://github.com/datadubai/dubai-real-estate-dld",
+      "sha256": "62ec88f9dc820f03cb26c9c07e4bd6368d6a506b08dd56ed36c44a7238edf9e7",
+      "est_tokens": 137,
+      "ax_score": 100,
+      "trust_score": 100,
+      "grade": "A+",
+      "metadata_gaps": [],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.datadubai/dubai-real-estate@1.1.1",
+      "slug": "ae-datadubai-dubai-real-estate-1-1-1",
+      "type": "mcp-registry",
+      "source_url": "https://github.com/datadubai/dubai-real-estate-dld",
+      "sha256": "ada0635d48b0f75d5cee50cfa8aa50b366cb06ba23d714456ce7636d015c62ff",
+      "est_tokens": 137,
+      "ax_score": 100,
+      "trust_score": 100,
+      "grade": "A+",
+      "metadata_gaps": [],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -241,7 +277,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -259,7 +295,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -277,7 +313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -295,7 +331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -313,7 +349,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -331,7 +367,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -349,7 +385,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -367,7 +403,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -385,7 +421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -403,7 +439,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -421,7 +457,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -439,7 +475,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -457,7 +493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -475,7 +511,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -493,7 +529,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -511,7 +547,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -529,7 +565,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -547,7 +583,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -565,7 +601,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -583,7 +619,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -601,7 +637,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -619,7 +655,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -637,7 +673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -655,7 +691,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -673,7 +709,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -691,7 +727,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -709,7 +745,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -727,7 +763,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -745,7 +781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -763,7 +799,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -783,7 +819,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -801,7 +837,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -819,7 +855,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -837,7 +873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -857,7 +893,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -877,7 +913,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -897,7 +933,47 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.employerofrecord/moha@1.0.0",
+      "slug": "ae-employerofrecord-moha-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "045fd78381b5c79a3e0b8b66eeb802c68da6daf10b0c8df50161077c7120f725",
+      "est_tokens": 95,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.employerofrecord/moha-account@1.0.0",
+      "slug": "ae-employerofrecord-moha-account-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "70456f5c162cf419c05d9192e307f44b9c3bc2790f5657988461be5c791508bd",
+      "est_tokens": 97,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -917,7 +993,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -937,7 +1013,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.events/events@1.0.0",
+      "slug": "aero-events-events-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "c0b54d9bf8ab9864316fc1c9422d5a1e5e773825cf8fe08f590723a4763957f0",
+      "est_tokens": 98,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -957,7 +1053,127 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.vibe/vibe-talk@1.0.0",
+      "slug": "aero-vibe-vibe-talk-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "1ac93f01bc3cb9bad4a1da58bf0d882883da4906b5a78e49e429532f6ccdaa48",
+      "est_tokens": 99,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.vibe/vibe-talk@1.0.1",
+      "slug": "aero-vibe-vibe-talk-1-0-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "f147f4d0cbab2193c8e926c66f911276022431c73d22b1f55bbf3e2bf59d56da",
+      "est_tokens": 99,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.grovisor/grotax@1.2.0",
+      "slug": "ae-grovisor-grotax-1-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "79b902a6e97c4ec72c43aa107d313010bc9eebeb693d0fb5a072591e2e45e02b",
+      "est_tokens": 100,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.grovisor/grotax@1.3.0",
+      "slug": "ae-grovisor-grotax-1-3-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "c3f601af94d907f33df742c9609b38bc5f49b0593ce5d30f848bedeca509d231",
+      "est_tokens": 100,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.mrk/dubai-property@1.0.0",
+      "slug": "ae-mrk-dubai-property-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "a89c4d50d30ad80ada68ae50eedc95d9bff020f52aed3d8c1856e1e42f66f314",
+      "est_tokens": 100,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.ovation/properties@0.2.0",
+      "slug": "ae-ovation-properties-0-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "bc4565bc39a538fe970d05705a7a3a07c483382ea314bd6289d4ba18a3df3a0d",
+      "est_tokens": 100,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -977,7 +1193,47 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.mrk/dubai-property@1.0.2",
+      "slug": "ae-mrk-dubai-property-1-0-2",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "9634111b92b5f85964cdc9b620859038411a955549e7873afef7a8b002d8469f",
+      "est_tokens": 101,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.ovation/properties@0.1.1",
+      "slug": "ae-ovation-properties-0-1-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "987d80ee23fde6ec11d78076c30b8ff3cc8114bd5a6b9f1e3ba676738e95c7f7",
+      "est_tokens": 101,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -997,7 +1253,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1017,7 +1273,47 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.framerfy/store-builder@1.0.0",
+      "slug": "ae-framerfy-store-builder-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "cdcb09b78605784d27ee0f7481601ff6faa6b7dc3a82141bf626f4b109e876a5",
+      "est_tokens": 104,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.lomi/mcp@1.0.0",
+      "slug": "africa-lomi-mcp-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "4aed58b6b7028b036c5d311ec898b2487334833e0f713f4f7ef254c227d46df0",
+      "est_tokens": 104,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1037,7 +1333,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.wevalue/wevalue-ai@1.0.0",
+      "slug": "ae-wevalue-wevalue-ai-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "43e5eca4fb5097b36b24573c8a986723b331a391a61c413ea9967b32089cafa6",
+      "est_tokens": 105,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1057,7 +1373,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1077,7 +1393,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.lipslay/concierge@1.0.0",
+      "slug": "ae-lipslay-concierge-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "c872fdf401e9a6e26759fd0ebd6d17a99b0fdfde281666367933fb7d66c4aa0a",
+      "est_tokens": 106,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1097,7 +1433,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1117,7 +1453,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1137,7 +1473,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1157,7 +1493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1177,7 +1513,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1197,7 +1533,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.brainy/grocery-prices@1.1.0",
+      "slug": "ae-brainy-grocery-prices-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "5771d905fabb4b5b4eb7166e9b2fd1c8eb6a8bfffb278f452d13da06f533844c",
+      "est_tokens": 111,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1217,7 +1573,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1237,7 +1593,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.startuplist/mcp@1.0.0",
+      "slug": "africa-startuplist-mcp-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "b069192162c56f8a594f0e2533e762831fe8c43720d910bf732a80a21b7afed3",
+      "est_tokens": 112,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1257,7 +1633,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.transfersco/fares@1.2.0",
+      "slug": "africa-transfersco-fares-1-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "e5ca818126d0fc284b4d47972e1e4620779011ad2428e56bee24c288eacb80bd",
+      "est_tokens": 113,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1277,7 +1673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1297,7 +1693,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.brainy/grocery-prices@2.0.0",
+      "slug": "ae-brainy-grocery-prices-2-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "70039c4242ac53ded683ec3b823e6b9b66946f6433de340e3217d236163ebb86",
+      "est_tokens": 114,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1317,7 +1733,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1337,7 +1753,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1357,7 +1773,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1377,7 +1793,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1397,7 +1813,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1417,7 +1833,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.projectory/mcp@0.6.0",
+      "slug": "ae-projectory-mcp-0-6-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "1aeb9cbb2bd40422814f85a66b90a4ff83efc6eec680af4242e692eefecba0c5",
+      "est_tokens": 122,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1437,7 +1873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1457,7 +1893,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1477,7 +1913,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1497,7 +1933,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1517,7 +1953,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1537,7 +1973,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1557,7 +1993,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1577,7 +2013,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.projectory/mcp@0.8.0",
+      "slug": "ae-projectory-mcp-0-8-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "4571734655c5050d5678c6b583ca77b6c166194d15f6451926b5cf9483e70330",
+      "est_tokens": 123,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1597,7 +2053,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1617,7 +2073,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1637,7 +2093,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1657,7 +2113,67 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.genosys/genosys@1.1.0",
+      "slug": "ae-genosys-genosys-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "a9e6e738b93e4b6deb3fb40f01c5feee6dd1761a36f15c73b70f5715326ae873",
+      "est_tokens": 124,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.genosys/genosys@1.2.0",
+      "slug": "ae-genosys-genosys-1-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "f995ccc740c392b39c9fc5107acd8dcf9da1337834ca956233fea2f5b45d0219",
+      "est_tokens": 124,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.wiro/wiro@1.0.0",
+      "slug": "ae-wiro-wiro-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "2d0335210e702ae1226e3bf2a1e9b8670dc963616bb7042e660321de88bd004e",
+      "est_tokens": 124,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1677,7 +2193,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1697,7 +2213,47 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.projectory/mcp@0.7.0",
+      "slug": "ae-projectory-mcp-0-7-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "1682901a0341e840d7150ce46fd7e9a9ea66657f2625ede508eb4bd31543df85",
+      "est_tokens": 126,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.menoosh/menoosh@1.0.0",
+      "slug": "ae-menoosh-menoosh-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "62018cd2334532466790cee8076fcf527af0bea412a1d9f433e661aea9d095e8",
+      "est_tokens": 128,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1717,7 +2273,67 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.discond/discond@1.1.0",
+      "slug": "ae-discond-discond-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "c0cc3a24a1b189b41942d55ef1d12c6fc3f33a0f5171ec68ade822bd4ed0f85a",
+      "est_tokens": 130,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.discond/discond@1.0.0",
+      "slug": "ae-discond-discond-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "628146562bcb87a8bc41caa05ab55324f7b8acc99a0dce9a0e6bc108f67b5c5a",
+      "est_tokens": 131,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.ovation/properties@0.2.1",
+      "slug": "ae-ovation-properties-0-2-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "05551d438621a5f60b9c76014013e50d6556575f02c6600505a3fab65c045543",
+      "est_tokens": 134,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1737,7 +2353,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1757,7 +2373,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1777,7 +2393,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1797,7 +2413,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1817,7 +2433,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1837,7 +2453,47 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.nineloops/nineloops@2.0.0",
+      "slug": "ae-nineloops-nineloops-2-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "405489dea05ebdb988334a6961244004c3a2a657d907b67effd5ac4f5526afdd",
+      "est_tokens": 135,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.divisi/divisi@26.12.6.1",
+      "slug": "africa-divisi-divisi-26-12-6-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "ee805d930aa90c58ee4e4f23aa84bb284b5792f3d7bd877eb3fc9307bc385224",
+      "est_tokens": 136,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1857,7 +2513,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.divisi/divisi@26.11.20.1",
+      "slug": "africa-divisi-divisi-26-11-20-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "8304ee7d70d2245a10ca817fdf55975dce21d6be3b53d2d7f37cb536d2c04ace",
+      "est_tokens": 139,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1877,7 +2553,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.transfersco/fares@1.3.0",
+      "slug": "africa-transfersco-fares-1-3-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "e0c6a25d677a4efc49abdeb60899787b69daef710b15b84210308754687c2388",
+      "est_tokens": 142,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1897,7 +2593,127 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.hirevana/hirevana@1.0.0",
+      "slug": "ae-hirevana-hirevana-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "03124d58ae499d64f17bdbc66cb13508e4461d14a09d6fa7ca407360ce90a3cc",
+      "est_tokens": 147,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.hirevana/hirevana@1.0.1",
+      "slug": "ae-hirevana-hirevana-1-0-1",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "e0e61ac3d86aa61b455f9f4f0ea188c5001f724d962103769f70448c126ed1e3",
+      "est_tokens": 147,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.waggle/fenlight@0.3.0",
+      "slug": "ae-waggle-fenlight-0-3-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "d0b6d57efb69ba2cb17e2157002591443b245cfb1abfcd121d428acd855da1fc",
+      "est_tokens": 148,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.easyvoice/tts@1.0.0",
+      "slug": "ae-easyvoice-tts-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "c26597c1a638c56eee5391493434ed9431c19e36a2ad644c4b644d13433c8f59",
+      "est_tokens": 149,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.waggle/vera@0.1.0",
+      "slug": "ae-waggle-vera-0-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "953806a9542d9f0306b63d14432d18a876e9dbfce9e28285e65342a8588e91ba",
+      "est_tokens": 149,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.waggle/vera@0.2.0",
+      "slug": "ae-waggle-vera-0-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "9c7562152f1b06b576991f7b58179f38d23f8021b9c57b98ea25185ec928c5f1",
+      "est_tokens": 149,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1917,7 +2733,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.propick/propick@1.0.0",
+      "slug": "ae-propick-propick-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "43ddac803ba85094c285f6a1cb3e29866b008757071b9c78e25a3f15410e40f8",
+      "est_tokens": 150,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1937,7 +2773,87 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.avioverse/library@1.0.0",
+      "slug": "aero-avioverse-library-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "186959e52d8519ff9282afbfd481cfee5fa6100138072e13df7b31bf56e3d560",
+      "est_tokens": 156,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.avioverse/library@2.0.0",
+      "slug": "aero-avioverse-library-2-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "019a0fc9626daee96b8634dadcb7db79006f85e2d9fd9741b6aa51287e2b7d52",
+      "est_tokens": 158,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.plantguide/dubai-gardening@1.0.0",
+      "slug": "ae-plantguide-dubai-gardening-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "756d2495723d844ca02e6cda9e1c1c89b7dccfa6cac2a4bd23be50330598f4d9",
+      "est_tokens": 165,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.plantguide/dubai-gardening@1.1.0",
+      "slug": "ae-plantguide-dubai-gardening-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "bd2b6608441fd10953a2b33e525b905b8b44e2b3f8c25860110163608c71c602",
+      "est_tokens": 166,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1957,7 +2873,87 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "aero.nerd/data@2.3.0",
+      "slug": "aero-nerd-data-2-3-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "d5bf64fa6a29cceaedcc39220d124ff1a93d32f92faf9958740980018eeee0fa",
+      "est_tokens": 210,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.transfersco/transfers@1.1.0",
+      "slug": "africa-transfersco-transfers-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "2f0bc5c4a4be11d53a0043f573845130b1600b6ddacda08bcf8258aa54d5e7f4",
+      "est_tokens": 228,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.transfersco/transfers@1.2.0",
+      "slug": "africa-transfersco-transfers-1-2-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "675d96e0e8dcef86e1dd2d1805ae5d58c1b37340b075d3c771c9b833c25429b8",
+      "est_tokens": 229,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.ugc/ugc@1.0.0",
+      "slug": "africa-ugc-ugc-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "4ae61492c277ed8f9ff6faaf2a1b45ad750d918029f8a5619b71abd9d8e355e6",
+      "est_tokens": 245,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-29T17:18:46Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1978,7 +2974,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:04:28Z"
+      "audited_at": "2026-12-29T17:18:46Z"
     }
   ]
 }

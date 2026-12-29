@@ -1,12 +1,12 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-29T17:02:58Z",
+  "generated_at": "2026-12-29T17:18:40Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "f59ce6f9af72349f0aab1106715c7bf6da4170724cd5dab5da2e8e917b29f2eb",
+  "source_sha256": "d669053d7802c39b8a625ccbf4e51a4591e22dc999c01b7f545104292929cd58",
   "model_count": 306,
   "models": [
     {
