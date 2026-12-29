@@ -1,12 +1,12 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-28T17:02:39Z",
+  "generated_at": "2026-12-29T17:02:58Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "3babcc38247989be8573fbea35a63fa4918f76de031ab6ac4dc6cd5181e52d8c",
+  "source_sha256": "f59ce6f9af72349f0aab1106715c7bf6da4170724cd5dab5da2e8e917b29f2eb",
   "model_count": 306,
   "models": [
     {
@@ -501,7 +501,7 @@
       "id": "deepseek/deepseek-v4-pro",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.89,
+      "input_usd_per_1m": 0.87894,
       "output_usd_per_1m": 1.5069,
       "updated_at": "2026-04-24"
     },
@@ -549,15 +549,15 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.02,
-      "output_usd_per_1m": 0.1,
+      "input_usd_per_1m": 0.015,
+      "output_usd_per_1m": 0.06,
       "updated_at": "2026-12-14"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.023,
+      "input_usd_per_1m": 0.038,
       "output_usd_per_1m": 0.135,
       "updated_at": "2026-12-14"
     },
@@ -949,8 +949,8 @@
       "id": "google/gemma-4-31b-it",
       "provider": "google",
       "context_length": 262144,
-      "input_usd_per_1m": 0.08,
-      "output_usd_per_1m": 0.133,
+      "input_usd_per_1m": 0.083,
+      "output_usd_per_1m": 0.139,
       "updated_at": "2026-04-02"
     },
     {
@@ -2021,8 +2021,8 @@
       "id": "qwen/qwen3-235b-a22b-2507",
       "provider": "qwen",
       "context_length": 262144,
-      "input_usd_per_1m": 0.14,
-      "output_usd_per_1m": 0.8,
+      "input_usd_per_1m": 0.09,
+      "output_usd_per_1m": 0.55,
       "updated_at": "2025-07-21"
     },
     {
@@ -2069,8 +2069,8 @@
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "provider": "qwen",
       "context_length": 262144,
-      "input_usd_per_1m": 0.15,
-      "output_usd_per_1m": 0.6,
+      "input_usd_per_1m": 0.07,
+      "output_usd_per_1m": 0.28,
       "updated_at": "2025-07-31"
     },
     {
