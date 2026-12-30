@@ -18,7 +18,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -31,6 +31,8 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 SITE_DIR = BASE_DIR / "site"
 SOURCES_FILE = BASE_DIR / "sources.json"
+BASELINE_FILE = BASE_DIR.parent / "reports" / "path1_daily_baseline.json"
+SHANGHAI_TZ = timezone(timedelta(hours=8))
 USER_AGENT = "VerityLab-TruthCollector/0.1 (+https://github.com/verity-agent-lab)"
 
 
@@ -324,6 +326,31 @@ def append_changelog(diff: dict[str, Any]) -> None:
         f.write("\n".join(entry) + "\n")
 
 
+def resolve_diff_baseline(
+    prev_snapshot: dict[str, Any] | None,
+    today_cst: str | None = None,
+    baseline_file: Path = BASELINE_FILE,
+) -> dict[str, Any] | None:
+    """Keep the first pre-run snapshot of each Asia/Shanghai day so same-day reruns never erase diffs."""
+    date_key = today_cst or datetime.now(SHANGHAI_TZ).strftime("%Y-%m-%d")
+    if baseline_file.exists():
+        try:
+            saved = json.loads(baseline_file.read_text(encoding="utf-8"))
+            if isinstance(saved, dict) and saved.get("baseline_date") == date_key:
+                snap = saved.get("snapshot")
+                if isinstance(snap, dict):
+                    return snap
+        except Exception:
+            pass
+    if prev_snapshot is not None:
+        baseline_file.parent.mkdir(parents=True, exist_ok=True)
+        baseline_file.write_text(
+            json.dumps({"baseline_date": date_key, "snapshot": prev_snapshot}, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    return prev_snapshot
+
+
 def run_collector() -> dict[str, Any]:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     SITE_DIR.mkdir(parents=True, exist_ok=True)
@@ -393,7 +420,8 @@ def run_collector() -> dict[str, Any]:
     if not ok:
         raise ValueError(f"Snapshot rejected by anomaly guard: {errors}")
 
-    diff = compute_diff(prev_snapshot, snapshot)
+    diff_baseline = resolve_diff_baseline(prev_snapshot)
+    diff = compute_diff(diff_baseline, snapshot)
 
     truth_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
     (DATA_DIR / "diff_latest.json").write_text(json.dumps(diff, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -1,4 +1,6 @@
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -93,6 +95,21 @@ class TestGroundTruthCollector(unittest.TestCase):
         self.assertEqual(len(out), 1)
         self.assertEqual(out[0]["input_usd_per_1m"], 3.0)
         self.assertEqual(out[0]["output_usd_per_1m"], 15.0)
+
+    def test_resolve_diff_baseline_preserves_same_day_diff_on_rerun(self):
+        with tempfile.TemporaryDirectory() as td:
+            bfile = Path(td) / "daily_baseline.json"
+            yesterday = _wrap(_sample_models(1.0, 3), "2026-12-30T00:00:00Z")
+            first_run = _wrap(_sample_models(2.0, 3), "2026-12-31T01:01:00Z")
+            # First run of 2026-12-31 locks yesterday as the daily baseline
+            base1 = collector.resolve_diff_baseline(yesterday, today_cst="2026-12-31", baseline_file=bfile)
+            self.assertEqual(base1["generated_at"], "2026-12-30T00:00:00Z")
+            self.assertEqual(collector.compute_diff(base1, first_run)["changed_count"], 3)
+
+            # Same-day rerun passes the intermediate snapshot, but baseline stays locked to yesterday
+            base2 = collector.resolve_diff_baseline(first_run, today_cst="2026-12-31", baseline_file=bfile)
+            self.assertEqual(base2["generated_at"], "2026-12-30T00:00:00Z")
+            self.assertEqual(collector.compute_diff(base2, first_run)["changed_count"], 3)
 
 
 if __name__ == "__main__":

@@ -61,3 +61,7 @@
 ## 2026-12-29T17:18:40Z
 - Added: 0 | Removed: 0 | Changed: 0
 
+## 2026-12-30T17:03:52Z
+- Added: 0 | Removed: 0 | Changed: 8
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
+

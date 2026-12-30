@@ -1,10 +1,115 @@
 {
-  "generated_at": "2026-12-29T17:18:40Z",
-  "previous_at": "2026-12-29T17:02:58Z",
+  "generated_at": "2026-12-30T17:03:52Z",
+  "previous_at": "2026-12-29T17:18:40Z",
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 0,
+  "changed_count": 8,
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.5,
+          "new": 0.496
+        },
+        "output_usd_per_1m": {
+          "old": 1.337,
+          "new": 1.451
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.87894,
+          "new": 0.9
+        },
+        "output_usd_per_1m": {
+          "old": 1.5069,
+          "new": 1.7
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.015,
+          "new": 0.15
+        },
+        "output_usd_per_1m": {
+          "old": 0.06,
+          "new": 0.6
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.038,
+          "new": 0.05
+        },
+        "output_usd_per_1m": {
+          "old": 0.135,
+          "new": 0.15
+        }
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.075,
+          "new": 0.0455
+        },
+        "output_usd_per_1m": {
+          "old": 0.225,
+          "new": 0.221
+        }
+      }
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.083,
+          "new": 0.087
+        },
+        "output_usd_per_1m": {
+          "old": 0.139,
+          "new": 0.146
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.09,
+          "new": 0.1
+        },
+        "output_usd_per_1m": {
+          "old": 0.3,
+          "new": 0.32
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "changes": {
+        "input_usd_per_1m": {
+          "old": 0.02,
+          "new": 0.06
+        },
+        "output_usd_per_1m": {
+          "old": 0.15,
+          "new": 0.36
+        }
+      }
+    }
+  ]
 }

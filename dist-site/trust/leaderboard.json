@@ -1,7 +1,7 @@
 {
   "schema_version": "verity-kya-board-v2",
   "audit_scope": "static_metadata_only",
-  "generated_at": "2026-12-29T17:18:46Z",
+  "generated_at": "2026-12-30T17:04:00Z",
   "live_registry_fetched": 150,
   "total_audited": 153,
   "clean_count": 153,
@@ -25,7 +25,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -43,7 +43,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -61,7 +61,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -79,7 +79,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -97,7 +97,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -115,7 +115,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -133,7 +133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -151,7 +151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -169,7 +169,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -187,7 +187,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -205,7 +205,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -223,7 +223,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -241,7 +241,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -259,7 +259,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -277,7 +277,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -295,7 +295,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -313,7 +313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -331,7 +331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -349,7 +349,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -367,7 +367,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -385,7 +385,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -403,7 +403,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -421,7 +421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -439,7 +439,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -457,7 +457,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -475,7 +475,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -493,7 +493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -511,7 +511,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -529,7 +529,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -547,7 +547,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -565,7 +565,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -583,7 +583,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -601,7 +601,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -619,7 +619,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -637,7 +637,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -655,7 +655,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -673,7 +673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -691,7 +691,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -709,7 +709,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -727,7 +727,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -745,7 +745,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -763,7 +763,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -781,7 +781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -799,7 +799,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -819,7 +819,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -837,7 +837,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -855,7 +855,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -873,7 +873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -893,7 +893,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -913,7 +913,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -933,7 +933,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -953,7 +953,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -973,7 +973,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -993,7 +993,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1013,7 +1013,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1033,7 +1033,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1053,7 +1053,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1073,7 +1073,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1093,7 +1093,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1113,7 +1113,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1133,7 +1133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1153,7 +1153,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1173,7 +1173,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1193,7 +1193,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1213,7 +1213,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1233,7 +1233,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1253,7 +1253,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1273,7 +1273,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1293,7 +1293,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1313,7 +1313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1333,7 +1333,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1353,7 +1353,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1373,7 +1373,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1393,7 +1393,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1413,7 +1413,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1433,7 +1433,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1453,7 +1453,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1473,7 +1473,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1493,7 +1493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1513,7 +1513,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1533,7 +1533,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1553,7 +1553,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1573,7 +1573,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1593,7 +1593,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1613,7 +1613,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1633,7 +1633,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1653,7 +1653,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1673,7 +1673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1693,7 +1693,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1713,7 +1713,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1733,7 +1733,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1753,7 +1753,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1773,7 +1773,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1793,7 +1793,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1813,7 +1813,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1833,7 +1833,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1853,7 +1853,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1873,7 +1873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1893,7 +1893,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1913,7 +1913,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1933,7 +1933,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1953,7 +1953,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1973,7 +1973,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1993,7 +1993,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2013,7 +2013,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2033,7 +2033,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2053,7 +2053,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2073,7 +2073,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2093,7 +2093,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2113,7 +2113,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2133,7 +2133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2153,7 +2153,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2173,7 +2173,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2193,7 +2193,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2213,7 +2213,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2233,7 +2233,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2253,7 +2253,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2273,7 +2273,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2293,7 +2293,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2313,7 +2313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2333,7 +2333,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2353,7 +2353,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2373,7 +2373,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2393,7 +2393,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2413,7 +2413,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2433,7 +2433,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2453,7 +2453,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2473,7 +2473,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "africa.divisi/divisi@26.12.30",
+      "slug": "africa-divisi-divisi-26-12-30",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "sha256": "0a84784ddd86d13293cd7709f83c5e5f1c01862ad61284287c153bb2dd79de22",
+      "est_tokens": 136,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2493,7 +2513,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2513,7 +2533,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2533,7 +2553,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2553,7 +2573,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2573,7 +2593,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2593,7 +2613,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2613,7 +2633,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2633,7 +2653,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2653,7 +2673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2673,7 +2693,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2693,7 +2713,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2713,7 +2733,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2733,7 +2753,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2753,7 +2773,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2773,7 +2793,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2793,7 +2813,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2813,7 +2833,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2833,7 +2853,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2853,7 +2873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2873,7 +2893,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2893,7 +2913,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2913,7 +2933,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2933,27 +2953,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.ugc/ugc@1.0.0",
-      "slug": "africa-ugc-ugc-1-0-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "4ae61492c277ed8f9ff6faaf2a1b45ad750d918029f8a5619b71abd9d8e355e6",
-      "est_tokens": 245,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:04:00Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2974,7 +2974,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-29T17:18:46Z"
+      "audited_at": "2026-12-30T17:03:59Z"
     }
   ]
 }
