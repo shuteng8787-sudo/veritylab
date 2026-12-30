@@ -1,12 +1,28 @@
 # VerityLab
 
 [![VerityLab CI](https://github.com/shuteng8787-sudo/veritylab/actions/workflows/ci.yml/badge.svg)](https://github.com/shuteng8787-sudo/veritylab/actions/workflows/ci.yml)
+[![Live Portal](https://img.shields.io/badge/Live_Portal-GitHub_Pages-0f766e)](https://shuteng8787-sudo.github.io/veritylab/)
+[![Release](https://img.shields.io/github/v/release/shuteng8787-sudo/veritylab)](https://github.com/shuteng8787-sudo/veritylab/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Neutral, open-source, provenance-hashed infrastructure for AI agents: live ground-truth pricing data, low-false-positive MCP / `SKILL.md` security & AX auditing, and zero-dependency deterministic verifiers.
 
 **Live Site:** https://shuteng8787-sudo.github.io/veritylab/  
 **Live Edge API (Free Tier, `x402`-ready):** https://veritylab-api.veritylab.workers.dev/v1/health
+
+## What It Answers
+
+- **Which LLM providers changed token pricing or context limits today?** → SHA-256 verified daily snapshot & diff feed across 300+ models (`/truth/`).
+- **Has an Official MCP Registry server or `SKILL.md` silently changed description since its last audit?** → Version-pinned `name@version` Rug-Pull hash-drift & hidden Unicode smuggling checks (`/trust/`).
+- **Will an MCP manifest, `SKILL.md`, or OpenAPI 3.x spec pass deterministic validation before shipping?** → Zero-dependency Node.js CLI / stdio MCP verifier returning compact JSON with `fix_hint` guidance (`/verify/`).
+
+## 30-Second Local Check (Zero External Dependencies)
+
+```bash
+git clone --depth 1 https://github.com/shuteng8787-sudo/veritylab.git
+cd veritylab
+node path3-deterministic-tools/bin/cli.js --type skill-md path3-deterministic-tools/skills/verity-verify/SKILL.md
+```
 
 ### Edge API Endpoints
 
