@@ -1,13 +1,13 @@
 {
   "schema_version": "verity-truth-v1",
-  "generated_at": "2026-12-30T17:03:52Z",
+  "generated_at": "2026-12-31T17:04:04Z",
   "primary_source": "openrouter_models",
   "source_urls": [
     "https://openrouter.ai/api/v1/models",
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
   ],
-  "source_sha256": "3bd8e81192e474dc76ffc12a6e7f1bb7c6503db86a743c3ecb5e7826997c2733",
-  "model_count": 306,
+  "source_sha256": "93a516a6cbc633c5c1e1c74203285fc06207d1586ad60f19523ab4169eec4d60",
+  "model_count": 304,
   "models": [
     {
       "id": "amazon/ergo-1.0",
@@ -21,8 +21,8 @@
       "id": "amazon/ergo-1.0:batch",
       "provider": "amazon",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.496,
-      "output_usd_per_1m": 1.451,
+      "input_usd_per_1m": 0.44,
+      "output_usd_per_1m": 1.317,
       "updated_at": "2026-12-01"
     },
     {
@@ -501,8 +501,8 @@
       "id": "deepseek/deepseek-v4-pro",
       "provider": "deepseek",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.9,
-      "output_usd_per_1m": 1.7,
+      "input_usd_per_1m": 1.3,
+      "output_usd_per_1m": 2.6,
       "updated_at": "2026-04-24"
     },
     {
@@ -949,8 +949,8 @@
       "id": "google/gemma-4-31b-it",
       "provider": "google",
       "context_length": 262144,
-      "input_usd_per_1m": 0.087,
-      "output_usd_per_1m": 0.146,
+      "input_usd_per_1m": 0.059,
+      "output_usd_per_1m": 0.098,
       "updated_at": "2026-04-02"
     },
     {
@@ -1048,22 +1048,6 @@
       "input_usd_per_1m": 0.18,
       "output_usd_per_1m": 0.18,
       "updated_at": "2025-04-30"
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "provider": "mistralai",
-      "context_length": 256000,
-      "input_usd_per_1m": 0.3,
-      "output_usd_per_1m": 0.9,
-      "updated_at": "2025-08-01"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "provider": "mistralai",
-      "context_length": 256000,
-      "input_usd_per_1m": 0.15,
-      "output_usd_per_1m": 0.45,
-      "updated_at": "2025-08-01"
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -2301,8 +2285,8 @@
       "id": "qwen/qwen3.8-27b:batch",
       "provider": "qwen",
       "context_length": 262144,
-      "input_usd_per_1m": 0.16,
-      "output_usd_per_1m": 2.0,
+      "input_usd_per_1m": 0.12,
+      "output_usd_per_1m": 1.5,
       "updated_at": "2026-08-14"
     },
     {
@@ -2357,8 +2341,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "provider": "qwen",
       "context_length": 1048576,
-      "input_usd_per_1m": 0.06,
-      "output_usd_per_1m": 0.36,
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.15,
       "updated_at": "2026-12-04"
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema_version": "verity-kya-board-v2",
   "audit_scope": "static_metadata_only",
-  "generated_at": "2026-12-30T17:04:00Z",
+  "generated_at": "2026-12-31T17:04:11Z",
   "live_registry_fetched": 150,
   "total_audited": 153,
   "clean_count": 153,
@@ -25,7 +25,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -43,7 +43,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -61,7 +61,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -79,7 +79,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -97,7 +97,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -115,7 +115,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -133,7 +133,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -151,7 +151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -169,7 +169,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -187,7 +187,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -205,7 +205,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -223,7 +223,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -241,7 +241,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -259,7 +259,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -277,7 +277,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -295,7 +295,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -313,7 +313,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -331,7 +331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -349,7 +349,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -367,7 +367,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -385,7 +385,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -403,7 +403,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -421,7 +421,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -439,7 +439,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -457,7 +457,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -475,7 +475,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -493,7 +493,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -511,7 +511,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -529,7 +529,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -547,7 +547,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -565,7 +565,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -583,7 +583,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -601,7 +601,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -619,7 +619,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -637,7 +637,25 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ac.newscience/scientific-discovery-evaluator@1.1.0",
+      "slug": "ac-newscience-scientific-discovery-evaluator-1-1-0",
+      "type": "mcp-registry",
+      "source_url": "https://github.com/founden-bot/biotech-event-data",
+      "sha256": "23200e9f44d6004c423ccea7e8ec81dac6b8292274a6fd0ab2d04768254e82c2",
+      "est_tokens": 151,
+      "ax_score": 100,
+      "trust_score": 100,
+      "grade": "A+",
+      "metadata_gaps": [],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -655,7 +673,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -673,7 +691,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -691,7 +709,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -709,7 +727,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -727,7 +745,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -745,7 +763,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -763,7 +781,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -781,7 +799,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -799,7 +817,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -819,7 +837,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -837,7 +855,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -855,7 +873,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -873,7 +891,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -881,7 +899,7 @@
       "id": "ac.snag/snag@1.0.0",
       "slug": "ac-snag-snag-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "4de8b0b3f3a0daecc32516c57b98831edfd3f25b35ab07f6b98ddf17680e33e6",
       "est_tokens": 82,
       "ax_score": 95,
@@ -893,7 +911,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -913,7 +931,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -921,7 +939,7 @@
       "id": "ad.spiral/spiral@1.0.0",
       "slug": "ad-spiral-spiral-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "9c1c503958d6e4df5821f370306dcd984c6f7ef928dd16478effb63ec3dca8b7",
       "est_tokens": 94,
       "ax_score": 95,
@@ -933,7 +951,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -941,7 +959,7 @@
       "id": "ae.employerofrecord/moha@1.0.0",
       "slug": "ae-employerofrecord-moha-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "045fd78381b5c79a3e0b8b66eeb802c68da6daf10b0c8df50161077c7120f725",
       "est_tokens": 95,
       "ax_score": 95,
@@ -953,7 +971,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -961,7 +979,7 @@
       "id": "ae.employerofrecord/moha-account@1.0.0",
       "slug": "ae-employerofrecord-moha-account-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "70456f5c162cf419c05d9192e307f44b9c3bc2790f5657988461be5c791508bd",
       "est_tokens": 97,
       "ax_score": 95,
@@ -973,7 +991,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -981,7 +999,7 @@
       "id": "ad.tributs/mcp@1.0.0",
       "slug": "ad-tributs-mcp-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "b6c5b9c4d0988740cbf2da4fbab508fade543b43532d217695d3109d716b7cce",
       "est_tokens": 98,
       "ax_score": 95,
@@ -993,7 +1011,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1001,7 +1019,7 @@
       "id": "ad.tributs/mcp@1.1.0",
       "slug": "ad-tributs-mcp-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "0a55948998dec61136ee0dbab42a06635376caa47fe071a596b4700036dc0de5",
       "est_tokens": 98,
       "ax_score": 95,
@@ -1013,7 +1031,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1021,7 +1039,7 @@
       "id": "aero.events/events@1.0.0",
       "slug": "aero-events-events-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "c0b54d9bf8ab9864316fc1c9422d5a1e5e773825cf8fe08f590723a4763957f0",
       "est_tokens": 98,
       "ax_score": 95,
@@ -1033,7 +1051,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1041,7 +1059,7 @@
       "id": "ad.inside/inside-ads@1.0.0",
       "slug": "ad-inside-inside-ads-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "eb6a3fc37c3ed3beb8bfcd24137ce2a0c00b92918fed9c41ee9e1da799e1de20",
       "est_tokens": 99,
       "ax_score": 95,
@@ -1053,7 +1071,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1061,7 +1079,7 @@
       "id": "aero.vibe/vibe-talk@1.0.0",
       "slug": "aero-vibe-vibe-talk-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "1ac93f01bc3cb9bad4a1da58bf0d882883da4906b5a78e49e429532f6ccdaa48",
       "est_tokens": 99,
       "ax_score": 95,
@@ -1073,7 +1091,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1081,7 +1099,7 @@
       "id": "aero.vibe/vibe-talk@1.0.1",
       "slug": "aero-vibe-vibe-talk-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "f147f4d0cbab2193c8e926c66f911276022431c73d22b1f55bbf3e2bf59d56da",
       "est_tokens": 99,
       "ax_score": 95,
@@ -1093,7 +1111,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1101,7 +1119,7 @@
       "id": "ae.grovisor/grotax@1.2.0",
       "slug": "ae-grovisor-grotax-1-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "79b902a6e97c4ec72c43aa107d313010bc9eebeb693d0fb5a072591e2e45e02b",
       "est_tokens": 100,
       "ax_score": 95,
@@ -1113,7 +1131,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1121,7 +1139,7 @@
       "id": "ae.grovisor/grotax@1.3.0",
       "slug": "ae-grovisor-grotax-1-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "c3f601af94d907f33df742c9609b38bc5f49b0593ce5d30f848bedeca509d231",
       "est_tokens": 100,
       "ax_score": 95,
@@ -1133,7 +1151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1141,7 +1159,7 @@
       "id": "ae.mrk/dubai-property@1.0.0",
       "slug": "ae-mrk-dubai-property-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "a89c4d50d30ad80ada68ae50eedc95d9bff020f52aed3d8c1856e1e42f66f314",
       "est_tokens": 100,
       "ax_score": 95,
@@ -1153,7 +1171,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1161,7 +1179,7 @@
       "id": "ae.ovation/properties@0.2.0",
       "slug": "ae-ovation-properties-0-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "bc4565bc39a538fe970d05705a7a3a07c483382ea314bd6289d4ba18a3df3a0d",
       "est_tokens": 100,
       "ax_score": 95,
@@ -1173,7 +1191,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1181,7 +1199,7 @@
       "id": "ae.brainy/chef-recipes@1.0.0",
       "slug": "ae-brainy-chef-recipes-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "24a98f28b3b7ec5ddc31bf2b260e2eb12f6c0ae2aee42069f11f81d8485db24c",
       "est_tokens": 101,
       "ax_score": 95,
@@ -1193,7 +1211,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1201,7 +1219,7 @@
       "id": "ae.mrk/dubai-property@1.0.2",
       "slug": "ae-mrk-dubai-property-1-0-2",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "9634111b92b5f85964cdc9b620859038411a955549e7873afef7a8b002d8469f",
       "est_tokens": 101,
       "ax_score": 95,
@@ -1213,7 +1231,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1221,7 +1239,7 @@
       "id": "ae.ovation/properties@0.1.1",
       "slug": "ae-ovation-properties-0-1-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "987d80ee23fde6ec11d78076c30b8ff3cc8114bd5a6b9f1e3ba676738e95c7f7",
       "est_tokens": 101,
       "ax_score": 95,
@@ -1233,7 +1251,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1253,7 +1271,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1261,7 +1279,7 @@
       "id": "ae.begad/shop@1.0.0",
       "slug": "ae-begad-shop-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "97a7ab0ae486b20c5f074f2ed4cb3e7d394e2debeb291055042a0653ea9e7bc7",
       "est_tokens": 104,
       "ax_score": 95,
@@ -1273,7 +1291,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1281,7 +1299,7 @@
       "id": "ae.framerfy/store-builder@1.0.0",
       "slug": "ae-framerfy-store-builder-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "cdcb09b78605784d27ee0f7481601ff6faa6b7dc3a82141bf626f4b109e876a5",
       "est_tokens": 104,
       "ax_score": 95,
@@ -1293,7 +1311,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1301,7 +1319,7 @@
       "id": "africa.lomi/mcp@1.0.0",
       "slug": "africa-lomi-mcp-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "4aed58b6b7028b036c5d311ec898b2487334833e0f713f4f7ef254c227d46df0",
       "est_tokens": 104,
       "ax_score": 95,
@@ -1313,7 +1331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1333,7 +1351,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ac.newscience/clinical-evidence@1.15.0",
+      "slug": "ac-newscience-clinical-evidence-1-15-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50",
+      "sha256": "52777b8bb16ca8e480cfb4ecd66c377ef32a82e9f16a958de208eb4ec4f2358a",
+      "est_tokens": 105,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1341,7 +1379,7 @@
       "id": "ae.wevalue/wevalue-ai@1.0.0",
       "slug": "ae-wevalue-wevalue-ai-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "43e5eca4fb5097b36b24573c8a986723b331a391a61c413ea9967b32089cafa6",
       "est_tokens": 105,
       "ax_score": 95,
@@ -1353,7 +1391,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1373,7 +1411,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1393,7 +1431,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1401,7 +1439,7 @@
       "id": "ae.lipslay/concierge@1.0.0",
       "slug": "ae-lipslay-concierge-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "c872fdf401e9a6e26759fd0ebd6d17a99b0fdfde281666367933fb7d66c4aa0a",
       "est_tokens": 106,
       "ax_score": 95,
@@ -1413,7 +1451,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1421,7 +1459,7 @@
       "id": "academy.jasonlau/classes@1.0.0",
       "slug": "academy-jasonlau-classes-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "0865989bfa6abd5a85242a379299a5a060c1ac24bf95ff43e4bef3e1f0069d9d",
       "est_tokens": 107,
       "ax_score": 95,
@@ -1433,7 +1471,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1441,7 +1479,7 @@
       "id": "ae.brainy.tax/uae-tax-rules@0.1.0",
       "slug": "ae-brainy-tax-uae-tax-rules-0-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "379b22a121a5a6d7c6a8de7486a7063a32b49072ae9fe3ce0a4305495aef2ed9",
       "est_tokens": 107,
       "ax_score": 95,
@@ -1453,7 +1491,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1461,7 +1499,7 @@
       "id": "ae.alexeysound/alexey-sound@1.0.0",
       "slug": "ae-alexeysound-alexey-sound-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "cd093e595bcae73b432bccbb82b2dd96c215e97c6bde2ed353f4d0cddf94340b",
       "est_tokens": 108,
       "ax_score": 95,
@@ -1473,7 +1511,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1481,7 +1519,7 @@
       "id": "ae.alexeysound/alexey-sound@1.0.1",
       "slug": "ae-alexeysound-alexey-sound-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "e54cd4b8bfbf49a74b7e1ba654d95e25eb8262ef62666b7232a5bb5a85ccb3c3",
       "est_tokens": 108,
       "ax_score": 95,
@@ -1493,7 +1531,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1501,7 +1539,7 @@
       "id": "ae.brainy.tipline/gta6@1.0.0",
       "slug": "ae-brainy-tipline-gta6-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "8eecaf86018eb1fb359bd883c2fbc0b0f3d60da5f599b0dd99bb4340c7ce15f7",
       "est_tokens": 109,
       "ax_score": 95,
@@ -1513,7 +1551,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1521,7 +1559,7 @@
       "id": "ae.brainy/grocery-prices@1.0.0",
       "slug": "ae-brainy-grocery-prices-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "9782a93a78c7ab05e54e368b1d1226240bd646b4bb4aea973dfa0ce9ebd29890",
       "est_tokens": 109,
       "ax_score": 95,
@@ -1533,7 +1571,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1541,7 +1579,7 @@
       "id": "ae.brainy/grocery-prices@1.1.0",
       "slug": "ae-brainy-grocery-prices-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "5771d905fabb4b5b4eb7166e9b2fd1c8eb6a8bfffb278f452d13da06f533844c",
       "est_tokens": 111,
       "ax_score": 95,
@@ -1553,7 +1591,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1561,7 +1599,7 @@
       "id": "academy.mycontent/google-ads@0.1.0",
       "slug": "academy-mycontent-google-ads-0-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "d081cbe2f65f4067c8df5e46baa3fc7bb8da389fbc083a4c119708f8ce881879",
       "est_tokens": 112,
       "ax_score": 95,
@@ -1573,7 +1611,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1581,7 +1619,7 @@
       "id": "ae.begad/account@1.0.0",
       "slug": "ae-begad-account-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "4ec4e98c65663f76217ec75c4193d452bc00f1e154db994223e966d4afc9cda5",
       "est_tokens": 112,
       "ax_score": 95,
@@ -1593,27 +1631,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.startuplist/mcp@1.0.0",
-      "slug": "africa-startuplist-mcp-1-0-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "b069192162c56f8a594f0e2533e762831fe8c43720d910bf732a80a21b7afed3",
-      "est_tokens": 112,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1621,7 +1639,7 @@
       "id": "academy.serviceengineer/se-ai@1.0.0",
       "slug": "academy-serviceengineer-se-ai-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "ee48816080c9d839f37d2757ddb85a159d0d20818afb9e83587e35320546d047",
       "est_tokens": 113,
       "ax_score": 95,
@@ -1633,27 +1651,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.transfersco/fares@1.2.0",
-      "slug": "africa-transfersco-fares-1-2-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "e5ca818126d0fc284b4d47972e1e4620779011ad2428e56bee24c288eacb80bd",
-      "est_tokens": 113,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1661,7 +1659,7 @@
       "id": "academy.careercopilot/career-co-pilot@2.0.0",
       "slug": "academy-careercopilot-career-co-pilot-2-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "7d11e39f8d31d7d146a5a1cea490097920c12ad2432dd2a8359e7801ed89b531",
       "est_tokens": 114,
       "ax_score": 95,
@@ -1673,7 +1671,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1681,7 +1679,7 @@
       "id": "ae.brainy/brainy-48@0.1.0",
       "slug": "ae-brainy-brainy-48-0-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "4f4ceeb9848af60c5ad65fe069f79bf98a11767db8c3af62b0a31df8056fd183",
       "est_tokens": 114,
       "ax_score": 95,
@@ -1693,7 +1691,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1701,7 +1699,7 @@
       "id": "ae.brainy/grocery-prices@2.0.0",
       "slug": "ae-brainy-grocery-prices-2-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "70039c4242ac53ded683ec3b823e6b9b66946f6433de340e3217d236163ebb86",
       "est_tokens": 114,
       "ax_score": 95,
@@ -1713,7 +1711,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1721,7 +1719,7 @@
       "id": "academy.ase/periodic-system@2026.4.1",
       "slug": "academy-ase-periodic-system-2026-4-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "fb90742957a223e8ca148359259e2e41cd2c7e643955287697b820069556fc16",
       "est_tokens": 116,
       "ax_score": 95,
@@ -1733,7 +1731,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1753,7 +1751,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1773,7 +1771,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1793,7 +1791,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1813,7 +1811,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ac.compare/air-conditioners@1.15.0",
+      "slug": "ac-compare-air-conditioners-1-15-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50",
+      "sha256": "3911c7e228e0360a7762447a877de59b412d2e0b6bf7abd97459a8a75f0a44e6",
+      "est_tokens": 122,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1833,7 +1851,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1841,7 +1859,7 @@
       "id": "ae.projectory/mcp@0.6.0",
       "slug": "ae-projectory-mcp-0-6-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "1aeb9cbb2bd40422814f85a66b90a4ff83efc6eec680af4242e692eefecba0c5",
       "est_tokens": 122,
       "ax_score": 95,
@@ -1853,7 +1871,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1873,7 +1891,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1893,7 +1911,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1913,7 +1931,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1933,7 +1951,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1953,7 +1971,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1973,7 +1991,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -1993,7 +2011,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2001,7 +2019,7 @@
       "id": "ae.brainy/brainy-48@0.2.0",
       "slug": "ae-brainy-brainy-48-0-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "56218953c4f7f264c28cc9cf730185afd007a00bb56272cc97164ccb49ce84e8",
       "est_tokens": 123,
       "ax_score": 95,
@@ -2013,7 +2031,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2021,7 +2039,7 @@
       "id": "ae.projectory/mcp@0.8.0",
       "slug": "ae-projectory-mcp-0-8-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "4571734655c5050d5678c6b583ca77b6c166194d15f6451926b5cf9483e70330",
       "est_tokens": 123,
       "ax_score": 95,
@@ -2033,7 +2051,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2053,7 +2071,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2073,7 +2091,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2093,7 +2111,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2113,7 +2131,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2121,7 +2139,7 @@
       "id": "ae.genosys/genosys@1.1.0",
       "slug": "ae-genosys-genosys-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "a9e6e738b93e4b6deb3fb40f01c5feee6dd1761a36f15c73b70f5715326ae873",
       "est_tokens": 124,
       "ax_score": 95,
@@ -2133,7 +2151,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2141,7 +2159,7 @@
       "id": "ae.genosys/genosys@1.2.0",
       "slug": "ae-genosys-genosys-1-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "f995ccc740c392b39c9fc5107acd8dcf9da1337834ca956233fea2f5b45d0219",
       "est_tokens": 124,
       "ax_score": 95,
@@ -2153,7 +2171,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2161,7 +2179,7 @@
       "id": "ae.wiro/wiro@1.0.0",
       "slug": "ae-wiro-wiro-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "2d0335210e702ae1226e3bf2a1e9b8670dc963616bb7042e660321de88bd004e",
       "est_tokens": 124,
       "ax_score": 95,
@@ -2173,7 +2191,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2193,7 +2211,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2213,7 +2231,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ac.newscience/scientific-discovery-evaluator@1.0.0",
+      "slug": "ac-newscience-scientific-discovery-evaluator-1-0-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
+      "sha256": "840ae8d16c88f143344bbe587f482259d9ab87477e947ef3100a60c77900aa29",
+      "est_tokens": 126,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2221,7 +2259,7 @@
       "id": "ae.projectory/mcp@0.7.0",
       "slug": "ae-projectory-mcp-0-7-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "1682901a0341e840d7150ce46fd7e9a9ea66657f2625ede508eb4bd31543df85",
       "est_tokens": 126,
       "ax_score": 95,
@@ -2233,7 +2271,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2241,7 +2279,7 @@
       "id": "ae.menoosh/menoosh@1.0.0",
       "slug": "ae-menoosh-menoosh-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "62018cd2334532466790cee8076fcf527af0bea412a1d9f433e661aea9d095e8",
       "est_tokens": 128,
       "ax_score": 95,
@@ -2253,7 +2291,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2261,7 +2299,7 @@
       "id": "ae.brainy/brainy-48@0.3.0",
       "slug": "ae-brainy-brainy-48-0-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "38059bed27315a9992ea1305f5698c36ee437a06fca8f3d4a46a63a1ef7f9766",
       "est_tokens": 130,
       "ax_score": 95,
@@ -2273,7 +2311,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2281,7 +2319,7 @@
       "id": "ae.discond/discond@1.1.0",
       "slug": "ae-discond-discond-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "c0cc3a24a1b189b41942d55ef1d12c6fc3f33a0f5171ec68ade822bd4ed0f85a",
       "est_tokens": 130,
       "ax_score": 95,
@@ -2293,7 +2331,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2301,7 +2339,7 @@
       "id": "ae.discond/discond@1.0.0",
       "slug": "ae-discond-discond-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "628146562bcb87a8bc41caa05ab55324f7b8acc99a0dce9a0e6bc108f67b5c5a",
       "est_tokens": 131,
       "ax_score": 95,
@@ -2313,7 +2351,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2321,7 +2359,7 @@
       "id": "ae.ovation/properties@0.2.1",
       "slug": "ae-ovation-properties-0-2-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "05551d438621a5f60b9c76014013e50d6556575f02c6600505a3fab65c045543",
       "est_tokens": 134,
       "ax_score": 95,
@@ -2333,7 +2371,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2353,7 +2391,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2361,7 +2399,7 @@
       "id": "ae.beachclubs/mcp@0.2.0",
       "slug": "ae-beachclubs-mcp-0-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "6bb2786b9bf90294144a9f87b8b7742cb62a52c647d5e3ac69888c5719b95379",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2373,7 +2411,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2381,7 +2419,7 @@
       "id": "ae.beachclubs/mcp@0.3.0",
       "slug": "ae-beachclubs-mcp-0-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "0c3da839de4ffb355e5ebc040a4b45a1c04403b5e30700098169d824266ddaa2",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2393,7 +2431,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2401,7 +2439,7 @@
       "id": "ae.beachclubs/mcp@0.3.3",
       "slug": "ae-beachclubs-mcp-0-3-3",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "015d6a1b7092f9fdab6cec91bd183db71500f25183a8946118bc0360abc90f50",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2413,7 +2451,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2421,7 +2459,7 @@
       "id": "ae.brainy/brainy-48@0.4.0",
       "slug": "ae-brainy-brainy-48-0-4-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "d0b06844bbfcae1ab4a3a4b3884367a3da4d7cc8fd3883d8d96f6bf16cd04f3e",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2433,7 +2471,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2441,7 +2479,7 @@
       "id": "ae.brainy/brainy-48@0.4.1",
       "slug": "ae-brainy-brainy-48-0-4-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "e4df0d1062b66d5f364cc0285abedc970cb05d477bb366d952a90d581e295c9d",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2453,7 +2491,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2461,7 +2499,7 @@
       "id": "ae.nineloops/nineloops@2.0.0",
       "slug": "ae-nineloops-nineloops-2-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "405489dea05ebdb988334a6961244004c3a2a657d907b67effd5ac4f5526afdd",
       "est_tokens": 135,
       "ax_score": 95,
@@ -2473,7 +2511,27 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
+    },
+    {
+      "schema_version": "verity-kya-v2",
+      "audit_scope": "static_metadata_only",
+      "id": "ae.ovation/properties@0.7.0",
+      "slug": "ae-ovation-properties-0-7-0",
+      "type": "mcp-registry",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
+      "sha256": "7c74011e50322f3db41cd13b05a8b271a25e9342b65e563197c89757c4fff15d",
+      "est_tokens": 136,
+      "ax_score": 95,
+      "trust_score": 95,
+      "grade": "A+",
+      "metadata_gaps": [
+        "missing_repository"
+      ],
+      "rug_pull_drift": false,
+      "findings_count": 0,
+      "findings": [],
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2481,7 +2539,7 @@
       "id": "africa.divisi/divisi@26.12.30",
       "slug": "africa-divisi-divisi-26-12-30",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "0a84784ddd86d13293cd7709f83c5e5f1c01862ad61284287c153bb2dd79de22",
       "est_tokens": 136,
       "ax_score": 95,
@@ -2493,7 +2551,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2501,7 +2559,7 @@
       "id": "africa.divisi/divisi@26.12.6.1",
       "slug": "africa-divisi-divisi-26-12-6-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "ee805d930aa90c58ee4e4f23aa84bb284b5792f3d7bd877eb3fc9307bc385224",
       "est_tokens": 136,
       "ax_score": 95,
@@ -2513,7 +2571,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2533,7 +2591,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2541,7 +2599,7 @@
       "id": "africa.divisi/divisi@26.11.20.1",
       "slug": "africa-divisi-divisi-26-11-20-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "8304ee7d70d2245a10ca817fdf55975dce21d6be3b53d2d7f37cb536d2c04ace",
       "est_tokens": 139,
       "ax_score": 95,
@@ -2553,7 +2611,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2561,7 +2619,7 @@
       "id": "ad.spiral/spiral@1.0.1",
       "slug": "ad-spiral-spiral-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "bb5c1e2a0d3a9c5afb9637534565ecffcb990388abbe71b77d8619a864c0468d",
       "est_tokens": 142,
       "ax_score": 95,
@@ -2573,27 +2631,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.transfersco/fares@1.3.0",
-      "slug": "africa-transfersco-fares-1-3-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "e0c6a25d677a4efc49abdeb60899787b69daef710b15b84210308754687c2388",
-      "est_tokens": 142,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2601,7 +2639,7 @@
       "id": "academy.serviceengineer/se-ai@1.0.1",
       "slug": "academy-serviceengineer-se-ai-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "cc67bd4d38ba72da36477d25804076f9930ab4fad587ab478c83fbbd39d2a0f7",
       "est_tokens": 143,
       "ax_score": 95,
@@ -2613,7 +2651,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2621,7 +2659,7 @@
       "id": "ae.hirevana/hirevana@1.0.0",
       "slug": "ae-hirevana-hirevana-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "03124d58ae499d64f17bdbc66cb13508e4461d14a09d6fa7ca407360ce90a3cc",
       "est_tokens": 147,
       "ax_score": 95,
@@ -2633,7 +2671,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2641,7 +2679,7 @@
       "id": "ae.hirevana/hirevana@1.0.1",
       "slug": "ae-hirevana-hirevana-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "e0e61ac3d86aa61b455f9f4f0ea188c5001f724d962103769f70448c126ed1e3",
       "est_tokens": 147,
       "ax_score": 95,
@@ -2653,7 +2691,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2661,7 +2699,7 @@
       "id": "ae.waggle/fenlight@0.3.0",
       "slug": "ae-waggle-fenlight-0-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "d0b6d57efb69ba2cb17e2157002591443b245cfb1abfcd121d428acd855da1fc",
       "est_tokens": 148,
       "ax_score": 95,
@@ -2673,7 +2711,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2681,7 +2719,7 @@
       "id": "ae.easyvoice/tts@1.0.0",
       "slug": "ae-easyvoice-tts-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "c26597c1a638c56eee5391493434ed9431c19e36a2ad644c4b644d13433c8f59",
       "est_tokens": 149,
       "ax_score": 95,
@@ -2693,7 +2731,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2701,7 +2739,7 @@
       "id": "ae.waggle/vera@0.1.0",
       "slug": "ae-waggle-vera-0-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "953806a9542d9f0306b63d14432d18a876e9dbfce9e28285e65342a8588e91ba",
       "est_tokens": 149,
       "ax_score": 95,
@@ -2713,7 +2751,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2721,7 +2759,7 @@
       "id": "ae.waggle/vera@0.2.0",
       "slug": "ae-waggle-vera-0-2-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "9c7562152f1b06b576991f7b58179f38d23f8021b9c57b98ea25185ec928c5f1",
       "est_tokens": 149,
       "ax_score": 95,
@@ -2733,7 +2771,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2741,7 +2779,7 @@
       "id": "ad.pantheon/mcp@1.0.0",
       "slug": "ad-pantheon-mcp-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "bfeaae9fa9ae964a45b96eb085efd68590a804c9a0d69001928e6848ad8a4b1d",
       "est_tokens": 150,
       "ax_score": 95,
@@ -2753,7 +2791,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2761,7 +2799,7 @@
       "id": "ae.propick/propick@1.0.0",
       "slug": "ae-propick-propick-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "43ddac803ba85094c285f6a1cb3e29866b008757071b9c78e25a3f15410e40f8",
       "est_tokens": 150,
       "ax_score": 95,
@@ -2773,7 +2811,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2781,7 +2819,7 @@
       "id": "ad.tide/mcp@2.0.0",
       "slug": "ad-tide-mcp-2-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "8bfae99f75b38acc1e465d09b865bf7dfcfadb93c21b7a7ac00ee44e4fc6d990",
       "est_tokens": 151,
       "ax_score": 95,
@@ -2793,7 +2831,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2801,7 +2839,7 @@
       "id": "aero.avioverse/library@1.0.0",
       "slug": "aero-avioverse-library-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "186959e52d8519ff9282afbfd481cfee5fa6100138072e13df7b31bf56e3d560",
       "est_tokens": 156,
       "ax_score": 95,
@@ -2813,7 +2851,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2821,7 +2859,7 @@
       "id": "aero.avioverse/library@2.0.0",
       "slug": "aero-avioverse-library-2-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "019a0fc9626daee96b8634dadcb7db79006f85e2d9fd9741b6aa51287e2b7d52",
       "est_tokens": 158,
       "ax_score": 95,
@@ -2833,7 +2871,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2841,7 +2879,7 @@
       "id": "ae.plantguide/dubai-gardening@1.0.0",
       "slug": "ae-plantguide-dubai-gardening-1-0-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "756d2495723d844ca02e6cda9e1c1c89b7dccfa6cac2a4bd23be50330598f4d9",
       "est_tokens": 165,
       "ax_score": 95,
@@ -2853,7 +2891,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2861,7 +2899,7 @@
       "id": "ae.plantguide/dubai-gardening@1.1.0",
       "slug": "ae-plantguide-dubai-gardening-1-1-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "bd2b6608441fd10953a2b33e525b905b8b44e2b3f8c25860110163608c71c602",
       "est_tokens": 166,
       "ax_score": 95,
@@ -2873,7 +2911,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2881,7 +2919,7 @@
       "id": "ae.brainy.tipline/gta6@1.0.1",
       "slug": "ae-brainy-tipline-gta6-1-0-1",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Ffda-complete-response-letters%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ac.newscience%2Fdrugs-in-development%3A1.2.0",
       "sha256": "53429372aec1d55ceaffd264a6d51125e8beaec8e99ab629777cc81278118a4d",
       "est_tokens": 167,
       "ax_score": 95,
@@ -2893,7 +2931,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2901,7 +2939,7 @@
       "id": "aero.nerd/data@2.3.0",
       "slug": "aero-nerd-data-2-3-0",
       "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
+      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fbrainy-48%3A0.3.0",
       "sha256": "d5bf64fa6a29cceaedcc39220d124ff1a93d32f92faf9958740980018eeee0fa",
       "est_tokens": 210,
       "ax_score": 95,
@@ -2913,47 +2951,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.transfersco/transfers@1.1.0",
-      "slug": "africa-transfersco-transfers-1-1-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "2f0bc5c4a4be11d53a0043f573845130b1600b6ddacda08bcf8258aa54d5e7f4",
-      "est_tokens": 228,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
-    },
-    {
-      "schema_version": "verity-kya-v2",
-      "audit_scope": "static_metadata_only",
-      "id": "africa.transfersco/transfers@1.2.0",
-      "slug": "africa-transfersco-transfers-1-2-0",
-      "type": "mcp-registry",
-      "source_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=50&cursor=ae.brainy%2Fgrocery-prices%3A1.0.0",
-      "sha256": "675d96e0e8dcef86e1dd2d1805ae5d58c1b37340b075d3c771c9b833c25429b8",
-      "est_tokens": 229,
-      "ax_score": 95,
-      "trust_score": 95,
-      "grade": "A+",
-      "metadata_gaps": [
-        "missing_repository"
-      ],
-      "rug_pull_drift": false,
-      "findings_count": 0,
-      "findings": [],
-      "audited_at": "2026-12-30T17:04:00Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     },
     {
       "schema_version": "verity-kya-v2",
@@ -2974,7 +2972,7 @@
       "rug_pull_drift": false,
       "findings_count": 0,
       "findings": [],
-      "audited_at": "2026-12-30T17:03:59Z"
+      "audited_at": "2026-12-31T17:04:11Z"
     }
   ]
 }

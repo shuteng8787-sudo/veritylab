@@ -65,3 +65,7 @@
 - Added: 0 | Removed: 0 | Changed: 8
 - Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, deepseek/deepseek-v4.1-flash-1214, deepseek/deepseek-v4.1-flash-1214:batch, google/gemma-4-26b-a4b-it`
 
+## 2026-12-31T17:04:04Z
+- Added: 0 | Removed: 2 | Changed: 5
+- Sample changed: `amazon/ergo-1.0:batch, deepseek/deepseek-v4-pro, google/gemma-4-31b-it, qwen/qwen3.8-27b:batch, qwen/qwen4-35b-a3b`
+
