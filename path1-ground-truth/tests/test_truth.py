@@ -2,6 +2,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -66,6 +67,8 @@ class TestGroundTruthCollector(unittest.TestCase):
         self.assertEqual(diff["changed_count"], 1)
         self.assertEqual(diff["added"], ["openai/model-3"])
         self.assertEqual(diff["removed"], ["openai/model-0"])
+        self.assertEqual(collector.shanghai_date_str(datetime(2027, 1, 1, 17, 5, 0, tzinfo=timezone.utc)), "2027-01-02")
+        self.assertIn("date_cst", diff)
 
     def test_render_html_and_llms_txt(self):
         snap = _wrap(_sample_models(1.5, 5))

@@ -198,6 +198,13 @@ def validate_snapshot(
     return len(errors) == 0, errors
 
 
+def shanghai_date_str(now_dt: datetime | None = None) -> str:
+    ref = now_dt or datetime.now(timezone.utc)
+    if ref.tzinfo is None:
+        ref = ref.replace(tzinfo=timezone.utc)
+    return ref.astimezone(SHANGHAI_TZ).strftime("%Y-%m-%d")
+
+
 def compute_diff(prev: dict[str, Any] | None, curr: dict[str, Any]) -> dict[str, Any]:
     prev_map = {m["id"]: m for m in (prev or {}).get("models", [])}
     curr_map = {m["id"]: m for m in curr.get("models", [])}
@@ -217,6 +224,7 @@ def compute_diff(prev: dict[str, Any] | None, curr: dict[str, Any]) -> dict[str,
 
     return {
         "generated_at": curr["generated_at"],
+        "date_cst": curr.get("date_cst") or shanghai_date_str(),
         "previous_at": (prev or {}).get("generated_at"),
         "added_count": len(added),
         "removed_count": len(removed),
@@ -394,10 +402,13 @@ def run_collector() -> dict[str, Any]:
         raise RuntimeError(f"All ground-truth sources failed: {fetch_errors}")
 
     combined_hash = sha256_bytes("|".join(source_hashes).encode("utf-8"))
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    date_cst = shanghai_date_str(now_utc)
     snapshot: dict[str, Any] = {
         "schema_version": "verity-truth-v1",
         "generated_at": now_iso,
+        "date_cst": date_cst,
         "primary_source": primary_source,
         "source_urls": used_urls,
         "source_sha256": combined_hash,
